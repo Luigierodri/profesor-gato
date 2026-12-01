@@ -1,0 +1,1801 @@
+{
+ "titulo": "MATE vs CAFÉ",
+ "segmentos": [
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "La mateína no existe. Es cafeína. La misma molécula, con nombre de marketing.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_01_hook_choque"
+   },
+   "fuentes": [
+    "F29"
+   ],
+   "sfx": "punch",
+   "n": 1
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "bastet",
+   "pose": "indignada",
+   "texto": "[shocked] ¿Perdón? ¿Me estás diciendo que mi mate es un café disfrazado?",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [
+    "F29"
+   ],
+   "sfx": null,
+   "n": 2
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Te digo más. Una sesión larga de mate puede sumar casi lo mismo que tres tazas de café.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [
+    "F28",
+    "F27"
+   ],
+   "sfx": null,
+   "n": 3
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "[sarcastic] Ay, sí. Habló el que toma cuatro cafés antes del almuerzo. Muy bien, gatito. Vamos a pelear con datos.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 4
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Mate contra café! ¡La pelea definitiva!",
+   "visual": {
+    "t": "titulo"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 5
+  },
+  {
+   "ronda": "PRESENTACION",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "En la esquina marrón: nacido en Etiopía, criado en Yemen. Ciento setenta y cinco millones de sacos que se toman al año. Poder especial: el madrugón.",
+   "visual": {
+    "t": "ficha",
+    "lado": "cafe"
+   },
+   "fuentes": [
+    "F01",
+    "F13"
+   ],
+   "sfx": null,
+   "n": 6
+  },
+  {
+   "ronda": "PRESENTACION",
+   "quien": "gato",
+   "pose": "dinero",
+   "texto": "Ese soy yo. Bueno, mi bebida. Profesor Gato, doctor en espresso.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_02_presentacion_gato"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 7
+  },
+  {
+   "ronda": "PRESENTACION",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "En la esquina verde: herencia guaraní. En Uruguay se toman unos diez kilos por persona al año. Poder especial: la ronda.",
+   "visual": {
+    "t": "ficha",
+    "lado": "mate"
+   },
+   "fuentes": [
+    "F06",
+    "F17"
+   ],
+   "sfx": null,
+   "n": 8
+  },
+  {
+   "ronda": "PRESENTACION",
+   "quien": "bastet",
+   "pose": "envivo",
+   "texto": "[confident] Bastet. Y vengo a ganar, che.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_03_presentacion_bastet"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 9
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Round uno! ¡Origen!",
+   "visual": {
+    "t": "round",
+    "n": 1,
+    "nombre": "ORIGEN"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 10
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "El café arranca en Etiopía. Pero como bebida aparece en Yemen, en el siglo quince.",
+   "visual": {
+    "t": "img",
+    "img": "r1_yemen",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "F01"
+   ],
+   "sfx": null,
+   "n": 11
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Los sufíes lo tomaban para aguantar despiertos las oraciones de la noche.",
+   "visual": {
+    "t": "img",
+    "img": "r1_sufies",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F01"
+   ],
+   "sfx": null,
+   "n": 12
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "[sarcastic] O sea que el café nació para no dormir. Qué saludable todo.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 13
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "gato",
+   "pose": "indignado",
+   "texto": "Y fue tan poderoso que lo prohibieron. En La Meca, en mil quinientos once, cerraron los cafés y quemaron los granos.",
+   "visual": {
+    "t": "img",
+    "img": "r1_meca_prohibicion",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F02"
+   ],
+   "sfx": null,
+   "n": 14
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "En Estambul, el sultán Murad cuarto cerró los cafés por miedo a que ahí se armaran conspiraciones.",
+   "visual": {
+    "t": "img",
+    "img": "r1_estambul",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "F03"
+   ],
+   "sfx": null,
+   "n": 15
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "gato",
+   "pose": "piensa",
+   "texto": "Y Suecia lo prohibió cinco veces. En mil setecientos noventa y cuatro, la gente le hizo un funeral a su cafetera.",
+   "visual": {
+    "t": "img",
+    "img": "r1_funeral_cafetera",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F05"
+   ],
+   "sfx": null,
+   "n": 16
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "bastet",
+   "pose": "asombrada",
+   "texto": "[laughs] ¿Un funeral a la cafetera? Bueno, a mí también me prohibieron, ¿eh?",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 17
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "bastet",
+   "pose": "explica",
+   "texto": "Los guaraníes ya tomaban yerba antes de que llegaran los españoles. Y en mil seiscientos dieciséis, el gobernador Hernandarias la prohibió.",
+   "visual": {
+    "t": "img",
+    "img": "r1_guaranies",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "F06",
+    "F07"
+   ],
+   "sfx": null,
+   "n": 18
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "Los jesuitas primero la criticaban. Después la cultivaron tanto que le decían el té de los jesuitas.",
+   "visual": {
+    "t": "img",
+    "img": "r1_jesuitas",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F08"
+   ],
+   "sfx": null,
+   "n": 19
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "Y la mejor: en el Paraguay colonial, como casi no había monedas, la yerba se usaba como plata. ¿Tu café pagó cuentas, gatito?",
+   "visual": {
+    "t": "img",
+    "img": "r1_yerba_moneda",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F09"
+   ],
+   "sfx": null,
+   "n": 20
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "gato",
+   "pose": "piensa",
+   "texto": "Paso.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 21
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Punto para el mate!",
+   "visual": {
+    "t": "marcador",
+    "cafe": 0,
+    "mate": 1,
+    "msg": "PUNTO PARA EL MATE"
+   },
+   "fuentes": [],
+   "sfx": "ko",
+   "n": 22
+  },
+  {
+   "ronda": "R1 Origen",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Disfrútalo. Porque en el round dos saco la calculadora.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 23
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Round dos! ¡Quién lo produce!",
+   "visual": {
+    "t": "round",
+    "n": 2,
+    "nombre": "¿QUIÉN LO PRODUCE?"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 24
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "gato",
+   "pose": "dinero",
+   "texto": "El mundo produce unos ciento setenta y nueve millones de sacos de café al año. Cada saco, de sesenta kilos.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "numero",
+     "titulo": "Café producido en el mundo",
+     "unidad": "M sacos",
+     "datos": [
+      [
+       "2025/26",
+       178.8
+      ]
+     ],
+     "fuente": "USDA FAS 2026"
+    }
+   },
+   "fuentes": [
+    "F10"
+   ],
+   "sfx": null,
+   "n": 25
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Brasil solo hace sesenta y cinco millones. Vietnam, treinta y dos. Y tercero, Colombia, con casi quince.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Top productores de café",
+     "unidad": "M sacos",
+     "datos": [
+      [
+       "Brasil",
+       65.0
+      ],
+      [
+       "Vietnam",
+       31.7
+      ],
+      [
+       "Colombia",
+       14.8
+      ]
+     ],
+     "fuente": "USDA FAS · FNC 2025"
+    }
+   },
+   "fuentes": [
+    "F11"
+   ],
+   "sfx": null,
+   "n": 26
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "Y Colombia viene de su mejor cosecha en más de treinta años. Lo digo con orgullo de parce.",
+   "visual": {
+    "t": "img",
+    "img": "r2_cafetal_colombia",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "F12"
+   ],
+   "sfx": null,
+   "n": 27
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "bastet",
+   "pose": "explica",
+   "texto": "La yerba sale casi toda de tres países: Argentina, Brasil y Paraguay. Y Argentina es la primera.",
+   "visual": {
+    "t": "img",
+    "img": "mapa_yerba",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F15"
+   ],
+   "sfx": null,
+   "n": 28
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "El año pasado, de sus molinos salieron unos trescientos veinticinco millones de kilos.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "numero",
+     "titulo": "Yerba a salida de molino · Argentina",
+     "unidad": "M kg",
+     "datos": [
+      [
+       "2025",
+       324.8
+      ]
+     ],
+     "fuente": "INYM 2025"
+    }
+   },
+   "fuentes": [
+    "F14"
+   ],
+   "sfx": null,
+   "n": 29
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Trescientos veinticinco millones de kilos. Qué tierno. El café del mundo pesa unas treinta y tres veces eso.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Toneladas por año",
+     "unidad": "M t",
+     "datos": [
+      [
+       "Café (mundo)",
+       10.7
+      ],
+      [
+       "Yerba (Argentina)",
+       0.32
+      ]
+     ],
+     "fuente": "USDA 2026 · INYM 2025"
+    }
+   },
+   "fuentes": [
+    "F10",
+    "F14"
+   ],
+   "sfx": null,
+   "n": 30
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "Ajá. Pero adivina quién compra más de la mitad de la yerba que exporta Argentina.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 31
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "gato",
+   "pose": "piensa",
+   "texto": "¿Uruguay?",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 32
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "Siria. Más del sesenta por ciento. Y Uruguay, que casi no cultiva yerba, es el país que más toma del mundo. Se la compra a Brasil.",
+   "visual": {
+    "t": "img",
+    "img": "mapa_siria",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F16",
+    "F17"
+   ],
+   "sfx": null,
+   "n": 33
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "gato",
+   "pose": "dinero",
+   "texto": "Lindo dato. Igual pierdes por kilos.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 34
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Punto para el café!",
+   "visual": {
+    "t": "marcador",
+    "cafe": 1,
+    "mate": 1,
+    "msg": "PUNTO PARA EL CAFÉ"
+   },
+   "fuentes": [],
+   "sfx": "ko",
+   "n": 35
+  },
+  {
+   "ronda": "R2 Produccion",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "[sarcastic] Bueno, hablemos de plata entonces. Ahí sí te quiero ver.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 36
+  },
+  {
+   "ronda": "R3 Precio",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Round tres! ¡Cuánto cuesta!",
+   "visual": {
+    "t": "round",
+    "n": 3,
+    "nombre": "¿CUÁNTO CUESTA?"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 37
+  },
+  {
+   "ronda": "R3 Precio",
+   "quien": "gato",
+   "pose": "indignado",
+   "texto": "El precio del café es una montaña rusa. En octubre del año pasado, el arábica tocó su récord: casi cuatro dólares y medio la libra.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Café arábica (USD por libra)",
+     "unidad": "USD/lb",
+     "datos": [
+      [
+       "Récord oct 2025",
+       4.38
+      ],
+      [
+       "Oct 2026",
+       2.85
+      ]
+     ],
+     "fuente": "Bloomberg · Trading Economics"
+    }
+   },
+   "fuentes": [
+    "F20",
+    "F21"
+   ],
+   "sfx": null,
+   "n": 38
+  },
+  {
+   "ronda": "R3 Precio",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Este año volvió a bajar, a menos de tres. Pero la taza en el bar sigue siendo otra historia.",
+   "visual": {
+    "t": "img",
+    "img": "r3_cafeteria",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "F21"
+   ],
+   "sfx": null,
+   "n": 39
+  },
+  {
+   "ronda": "R3 Precio",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "A principios del año pasado, una taza costaba un dólar y medio en Bogotá. Dos y medio en Ciudad de México. Y tres y medio en Buenos Aires.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Una taza de café en un bar",
+     "unidad": "USD",
+     "datos": [
+      [
+       "Bogotá",
+       1.5
+      ],
+      [
+       "CDMX",
+       2.5
+      ],
+      [
+       "Buenos Aires",
+       3.5
+      ]
+     ],
+     "fuente": "iProfesional · Portafolio 2025"
+    }
+   },
+   "fuentes": [
+    "F22"
+   ],
+   "sfx": null,
+   "n": 40
+  },
+  {
+   "ronda": "R3 Precio",
+   "quien": "bastet",
+   "pose": "asombrada",
+   "texto": "[laughs] ¿Tres dólares y medio por un cafecito? Con razón allá toman mate.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 41
+  },
+  {
+   "ronda": "R3 Precio",
+   "quien": "bastet",
+   "pose": "explica",
+   "texto": "Medio kilo de yerba en Argentina cuesta entre uno y medio y dos y medio dólares. Un mate lleva unos cincuenta gramos.",
+   "visual": {
+    "t": "img",
+    "img": "r3_yerba_paquete",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F24",
+    "F25"
+   ],
+   "sfx": null,
+   "n": 42
+  },
+  {
+   "ronda": "R3 Precio",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "Eso da unos veinte centavos por mate. Y si lo compartes entre cuatro, cinco centavos cada uno.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "¿Cuánto pagas por persona?",
+     "unidad": "USD",
+     "datos": [
+      [
+       "Taza en bar (Bs. As.)",
+       3.5
+      ],
+      [
+       "Mate (cada uno)",
+       0.05
+      ]
+     ],
+     "fuente": "CEPA 2026 · cálculo propio"
+    }
+   },
+   "fuentes": [
+    "F24",
+    "F25",
+    "F26",
+    "F22"
+   ],
+   "sfx": "coins",
+   "n": 43
+  },
+  {
+   "ronda": "R3 Precio",
+   "quien": "gato",
+   "pose": "indignado",
+   "texto": "Eso no es un precio. Eso es una propina.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 44
+  },
+  {
+   "ronda": "R3 Precio",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "Y además viene con amigos. ¿Tu taza de tres dólares viene con amigos?",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 45
+  },
+  {
+   "ronda": "R3 Precio",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Punto para el mate!",
+   "visual": {
+    "t": "marcador",
+    "cafe": 1,
+    "mate": 2,
+    "msg": "PUNTO PARA EL MATE"
+   },
+   "fuentes": [],
+   "sfx": "ko",
+   "n": 46
+  },
+  {
+   "ronda": "R3 Precio",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "Fácil ganar en lo barato. Pero ahora vamos al cuerpo. Y ahí te tengo una sorpresa.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 47
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Round cuatro! ¡Efectos en el cuerpo!",
+   "visual": {
+    "t": "round",
+    "n": 4,
+    "nombre": "EFECTOS EN EL CUERPO"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 48
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "La mateína es cafeína. No es una prima, no es una versión suave. Es la misma molécula.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_04_molecula"
+   },
+   "fuentes": [
+    "F29"
+   ],
+   "sfx": null,
+   "n": 49
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "[sigh] Bueno, sí. Pero el mate trae teobromina, la misma que tiene el chocolate.",
+   "visual": {
+    "t": "img",
+    "img": "r4_teobromina",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F29"
+   ],
+   "sfx": null,
+   "n": 50
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Te la acepto. Ahora, cantidades. Una taza de café colado tiene unos noventa y cinco miligramos de cafeína.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [
+    "F27"
+   ],
+   "sfx": null,
+   "n": 51
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Un estudio midió una sesión de mate tradicional, con quince cebadas. Sumó hasta doscientos setenta miligramos. Casi tres tazas de café.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Cafeína (mg)",
+     "unidad": "mg",
+     "datos": [
+      [
+       "1 taza de café",
+       95
+      ],
+      [
+       "Mate (15 cebadas)",
+       270
+      ]
+     ],
+     "fuente": "MDPI Beverages 2026"
+    }
+   },
+   "fuentes": [
+    "F28",
+    "F27"
+   ],
+   "sfx": "punch",
+   "n": 52
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "bastet",
+   "pose": "indignada",
+   "texto": "¡Pero repartidos en toda la tarde!",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [
+    "F28"
+   ],
+   "sfx": null,
+   "n": 53
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Eso es verdad. Y la autoridad europea de alimentos dice que en un adulto sano, hasta cuatrocientos miligramos al día no preocupan. En el embarazo, la mitad.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Cafeína al día sin problema (EFSA)",
+     "unidad": "mg",
+     "datos": [
+      [
+       "Adulto sano",
+       400
+      ],
+      [
+       "Embarazo",
+       200
+      ]
+     ],
+     "fuente": "EFSA 2015"
+    }
+   },
+   "fuentes": [
+    "F30"
+   ],
+   "sfx": null,
+   "n": 54
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "gato",
+   "pose": "dinero",
+   "texto": "Lo bueno: una revisión enorme encontró que quien toma tres o cuatro tazas al día tiene cerca de un diecisiete por ciento menos riesgo de morir.",
+   "visual": {
+    "t": "img",
+    "img": "r4_estudio",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F33"
+   ],
+   "sfx": null,
+   "n": 55
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "gato",
+   "pose": "piensa",
+   "texto": "Pero es una asociación. No prueba que el café sea la causa. Los mismos autores dicen que nadie empiece a tomar café por eso.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [
+    "F33"
+   ],
+   "sfx": null,
+   "n": 56
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "bastet",
+   "pose": "preocupada",
+   "texto": "Y lo malo me toca a mí. La agencia de cáncer de la OMS dice que las bebidas a más de sesenta y cinco grados probablemente causan cáncer de esófago.",
+   "visual": {
+    "t": "img",
+    "img": "r4_termometro",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F32"
+   ],
+   "sfx": null,
+   "n": 57
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "bastet",
+   "pose": "triste",
+   "texto": "Y el mate muchas veces se toma así de caliente.",
+   "visual": {
+    "t": "img",
+    "img": "r4_termometro",
+    "mov": "zoom_out"
+   },
+   "fuentes": [
+    "F32"
+   ],
+   "sfx": null,
+   "n": 58
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "¿Ves? El mate es peligroso.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 59
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "bastet",
+   "pose": "indignada",
+   "texto": "No. El agua hirviendo es peligrosa. El mate frío no mostró ese efecto. Y tu café hirviendo cuenta igual, gatito.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [
+    "F32"
+   ],
+   "sfx": null,
+   "n": 60
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "gato",
+   "pose": "piensa",
+   "texto": "Bueno. Y el mío te quita el sueño. Con cien miligramos cerca de la hora de dormir, a algunos ya les cambia la noche.",
+   "visual": {
+    "t": "img",
+    "img": "r4_insomnio",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F31"
+   ],
+   "sfx": null,
+   "n": 61
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Empate! ¡Un punto para cada uno!",
+   "visual": {
+    "t": "marcador",
+    "cafe": 2,
+    "mate": 3,
+    "msg": "EMPATE · 1 PUNTO C/U"
+   },
+   "fuentes": [],
+   "sfx": "ko",
+   "n": 62
+  },
+  {
+   "ronda": "R4 Cuerpo",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "Y si es la misma droga, adivina qué pasa cuando la dejas.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 63
+  },
+  {
+   "ronda": "R5 Adiccion",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Round cinco! ¡La adicción!",
+   "visual": {
+    "t": "round",
+    "n": 5,
+    "nombre": "¿GENERA ADICCIÓN?"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 64
+  },
+  {
+   "ronda": "R5 Adiccion",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "La cafeína genera dependencia física. Si la dejas de golpe, entre las doce y las veinticuatro horas llega el dolor de cabeza.",
+   "visual": {
+    "t": "img",
+    "img": "r5_dolor_cabeza",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F34"
+   ],
+   "sfx": null,
+   "n": 65
+  },
+  {
+   "ronda": "R5 Adiccion",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Después, el cansancio y el mal humor. Lo peor llega entre el primer y el segundo día. Y puede durar hasta nueve días.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Abstinencia de cafeína",
+     "unidad": "horas",
+     "datos": [
+      [
+       "Empieza",
+       24
+      ],
+      [
+       "Pico",
+       51
+      ],
+      [
+       "Puede durar",
+       216
+      ]
+     ],
+     "fuente": "Juliano & Griffiths 2004"
+    }
+   },
+   "fuentes": [
+    "F34"
+   ],
+   "sfx": null,
+   "n": 66
+  },
+  {
+   "ronda": "R5 Adiccion",
+   "quien": "bastet",
+   "pose": "envivo",
+   "texto": "[confident] Yo eso nunca lo he sentido.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 67
+  },
+  {
+   "ronda": "R5 Adiccion",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "Porque nunca has dejado el mate. Es la misma molécula, Bastet. Tu abstinencia es igualita a la mía.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [
+    "F29",
+    "F34"
+   ],
+   "sfx": null,
+   "n": 68
+  },
+  {
+   "ronda": "R5 Adiccion",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "[sigh] Okay. Pero lo mío no es solo química. El mate es un ritual. Alguien ceba, pasa el mate, se conversa. Uno vuelve por la gente.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_07_ronda_mate"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 69
+  },
+  {
+   "ronda": "R5 Adiccion",
+   "quien": "gato",
+   "pose": "dinero",
+   "texto": "Y yo vuelvo por la gente de la cafetería. Aunque no les hable.",
+   "visual": {
+    "t": "img",
+    "img": "r5_cafeteria_solo",
+    "mov": "zoom_in"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 70
+  },
+  {
+   "ronda": "R5 Adiccion",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "[sarcastic] Eso se llama soledad, gatito.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 71
+  },
+  {
+   "ronda": "R5 Adiccion",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Punto para el café! ¡Por no esconderse con otro nombre!",
+   "visual": {
+    "t": "marcador",
+    "cafe": 3,
+    "mate": 3,
+    "msg": "PUNTO PARA EL CAFÉ"
+   },
+   "fuentes": [],
+   "sfx": "ko",
+   "n": 72
+  },
+  {
+   "ronda": "R5 Adiccion",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Empatados. Ahora hablemos de plata grande. De países enteros que viven de esto.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 73
+  },
+  {
+   "ronda": "R6 Economia buena",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Round seis! ¡Economía, lo bueno!",
+   "visual": {
+    "t": "round",
+    "n": 6,
+    "nombre": "ECONOMÍA: LO BUENO"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 74
+  },
+  {
+   "ronda": "R6 Economia buena",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "En el mundo hay unos doce millones y medio de fincas de café. Y casi todas son pequeñas: el noventa y cinco por ciento tiene menos de cinco hectáreas.",
+   "visual": {
+    "t": "img",
+    "img": "r6_finca_pequena",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "F35"
+   ],
+   "sfx": null,
+   "n": 75
+  },
+  {
+   "ronda": "R6 Economia buena",
+   "quien": "gato",
+   "pose": "dinero",
+   "texto": "Unos veinticinco millones de familias lo cultivan. Y unos ciento veinticinco millones de personas viven de él.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Quién vive del café",
+     "unidad": "millones",
+     "datos": [
+      [
+       "Fincas",
+       12.5
+      ],
+      [
+       "Familias",
+       25
+      ],
+      [
+       "Viven de él",
+       125
+      ]
+     ],
+     "fuente": "Fairtrade · ICO"
+    }
+   },
+   "fuentes": [
+    "F35",
+    "F36"
+   ],
+   "sfx": null,
+   "n": 76
+  },
+  {
+   "ronda": "R6 Economia buena",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "Colombia lo convirtió en marca país. A finales de los cincuenta nació Juan Valdez, para representar a medio millón de caficultores.",
+   "visual": {
+    "t": "img",
+    "img": "r6_arriero_mula",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "F43"
+   ],
+   "sfx": null,
+   "n": 77
+  },
+  {
+   "ronda": "R6 Economia buena",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Y el Paisaje Cultural Cafetero es patrimonio de la humanidad desde dos mil once.",
+   "visual": {
+    "t": "img",
+    "img": "r6_eje_cafetero",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F44"
+   ],
+   "sfx": null,
+   "n": 78
+  },
+  {
+   "ronda": "R6 Economia buena",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "La yerba también tiene lo suyo. Argentina rompió su récord de exportación el año pasado: casi cincuenta y ocho millones de kilos.",
+   "visual": {
+    "t": "img",
+    "img": "r6_yerbal_exportacion",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "F14"
+   ],
+   "sfx": null,
+   "n": 79
+  },
+  {
+   "ronda": "R6 Economia buena",
+   "quien": "bastet",
+   "pose": "envivo",
+   "texto": "Y en el Río de la Plata y el sur de Brasil, el mate es casi un documento de identidad.",
+   "visual": {
+    "t": "img",
+    "img": "r6_mate_identidad",
+    "mov": "zoom_in"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 80
+  },
+  {
+   "ronda": "R6 Economia buena",
+   "quien": "gato",
+   "pose": "dinero",
+   "texto": "Lindo. Pero cuando hablamos de trabajo, el café juega en otra liga.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 81
+  },
+  {
+   "ronda": "R6 Economia buena",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Punto para el café!",
+   "visual": {
+    "t": "marcador",
+    "cafe": 4,
+    "mate": 3,
+    "msg": "PUNTO PARA EL CAFÉ"
+   },
+   "fuentes": [],
+   "sfx": "ko",
+   "n": 82
+  },
+  {
+   "ronda": "R6 Economia buena",
+   "quien": "bastet",
+   "pose": "preocupada",
+   "texto": "Ya. Ahora cuenta la otra parte. La que no sale en los comerciales.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 83
+  },
+  {
+   "ronda": "R7 Economia mala",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "Round siete. Economía, lo malo.",
+   "visual": {
+    "t": "round",
+    "n": 7,
+    "nombre": "ECONOMÍA: LO MALO"
+   },
+   "fuentes": [],
+   "sfx": "bell_suave",
+   "n": 84
+  },
+  {
+   "ronda": "R7 Economia mala",
+   "quien": "gato",
+   "pose": "piensa",
+   "texto": "Esta parte no tiene chiste. De lo que pagas por tu café, al caficultor le llega más o menos entre el cinco y el quince por ciento.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_05_cosecha_cafe"
+   },
+   "fuentes": [
+    "F37"
+   ],
+   "sfx": null,
+   "n": 85
+  },
+  {
+   "ronda": "R7 Economia mala",
+   "quien": "gato",
+   "pose": "piensa",
+   "texto": "Y por lo menos cinco millones y medio de caficultores viven bajo la línea de pobreza.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Al caficultor le llega…",
+     "unidad": "% del precio final",
+     "datos": [
+      [
+       "Estimación baja",
+       5
+      ],
+      [
+       "Estimación alta",
+       15
+      ]
+     ],
+     "fuente": "IDH 2024 · U. Melbourne"
+    }
+   },
+   "fuentes": [
+    "F37",
+    "F36"
+   ],
+   "sfx": null,
+   "n": 86
+  },
+  {
+   "ronda": "R7 Economia mala",
+   "quien": "bastet",
+   "pose": "triste",
+   "texto": "En la yerba pasa lo mismo. A fines del año pasado, al productor le llegaba cerca del once por ciento del precio del paquete. Lo más bajo desde dos mil diecinueve.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_06_cosecha_yerba"
+   },
+   "fuentes": [
+    "F38"
+   ],
+   "sfx": null,
+   "n": 87
+  },
+  {
+   "ronda": "R7 Economia mala",
+   "quien": "bastet",
+   "pose": "triste",
+   "texto": "Le pagaban la hoja verde a unos doscientos pesos el kilo. Y producirla cuesta más de cuatrocientos. Exportación récord, y el que la cosecha pierde plata.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Hoja verde de yerba (pesos/kg)",
+     "unidad": "ARS/kg",
+     "datos": [
+      [
+       "Le pagan",
+       200
+      ],
+      [
+       "Le cuesta producirla",
+       424
+      ]
+     ],
+     "fuente": "CEPA · INYM 2025"
+    }
+   },
+   "fuentes": [
+    "F39",
+    "F14"
+   ],
+   "sfx": null,
+   "n": 88
+  },
+  {
+   "ronda": "R7 Economia mala",
+   "quien": "gato",
+   "pose": "piensa",
+   "texto": "Y encima viene el clima. Hay estudios que calculan que para dos mil cincuenta la tierra buena para el café podría caer a la mitad.",
+   "visual": {
+    "t": "img",
+    "img": "r7_clima_seco",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F40"
+   ],
+   "sfx": null,
+   "n": 89
+  },
+  {
+   "ronda": "R7 Economia mala",
+   "quien": "bastet",
+   "pose": "preocupada",
+   "texto": "Y en los dos cultivos hay trabajo precario. Estados Unidos lista el café con trabajo infantil en varios países.",
+   "visual": {
+    "t": "img",
+    "img": "r7_manos_cosecha",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "F41"
+   ],
+   "sfx": null,
+   "n": 90
+  },
+  {
+   "ronda": "R7 Economia mala",
+   "quien": "bastet",
+   "pose": "triste",
+   "texto": "Y en la cosecha de yerba, los tareferos muchas veces trabajan a destajo y sin contrato.",
+   "visual": {
+    "t": "img",
+    "img": "r7_tarefero",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "F42"
+   ],
+   "sfx": null,
+   "n": 91
+  },
+  {
+   "ronda": "R7 Economia mala",
+   "quien": "gato",
+   "pose": "piensa",
+   "texto": "Este round no lo gana ninguno de los dos.",
+   "visual": {
+    "t": "duelo",
+    "serio": true
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 92
+  },
+  {
+   "ronda": "R7 Economia mala",
+   "quien": "bastet",
+   "pose": "triste",
+   "texto": "Lo pierde el que cosecha.",
+   "visual": {
+    "t": "duelo",
+    "serio": true
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 93
+  },
+  {
+   "ronda": "R7 Economia mala",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "Sin puntos.",
+   "visual": {
+    "t": "marcador",
+    "cafe": 4,
+    "mate": 3,
+    "msg": "SIN PUNTOS · PIERDE EL PRODUCTOR"
+   },
+   "fuentes": [],
+   "sfx": "bell_suave",
+   "n": 94
+  },
+  {
+   "ronda": "R7 Economia mala",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Respira. Que falta el round que de verdad importa.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 95
+  },
+  {
+   "ronda": "R8 Sabor",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Round ocho! ¡Cuál es más rico!",
+   "visual": {
+    "t": "round",
+    "n": 8,
+    "nombre": "¿CUÁL ES MÁS RICO?"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 96
+  },
+  {
+   "ronda": "R8 Sabor",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "¿Cuál es más rico? Objetivamente, ninguno. Así que contemos votos.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 97
+  },
+  {
+   "ronda": "R8 Sabor",
+   "quien": "gato",
+   "pose": "dinero",
+   "texto": "Votos en kilos. Finlandia: unos doce kilos de café por persona al año. Campeones del mundo.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Kilos por persona al año",
+     "unidad": "kg",
+     "datos": [
+      [
+       "Finlandia (café)",
+       12
+      ],
+      [
+       "Uruguay (yerba)",
+       10
+      ],
+      [
+       "Argentina (yerba)",
+       6.5
+      ]
+     ],
+     "fuente": "ICO · Statista · INYM"
+    }
+   },
+   "fuentes": [
+    "F19",
+    "F17",
+    "F18"
+   ],
+   "sfx": null,
+   "n": 98
+  },
+  {
+   "ronda": "R8 Sabor",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "Uruguay: unos diez kilos de yerba por persona. Y eso que casi no la cultivan.",
+   "visual": {
+    "t": "img",
+    "img": "r8_uruguay_rambla",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "F17"
+   ],
+   "sfx": null,
+   "n": 99
+  },
+  {
+   "ronda": "R8 Sabor",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "Doce contra diez. Gano yo.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 100
+  },
+  {
+   "ronda": "R8 Sabor",
+   "quien": "bastet",
+   "pose": "envivo",
+   "texto": "Pero el mate se pasa de mano en mano. El que ceba cuida a los demás. Eso no se mide en kilos.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_07_ronda_mate",
+    "offset": 4.0
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 101
+  },
+  {
+   "ronda": "R8 Sabor",
+   "quien": "gato",
+   "pose": "piensa",
+   "texto": "Eso fue un golpe bajo.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": "punch",
+   "n": 102
+  },
+  {
+   "ronda": "R8 Sabor",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Punto para el mate!",
+   "visual": {
+    "t": "marcador",
+    "cafe": 4,
+    "mate": 4,
+    "msg": "PUNTO PARA EL MATE"
+   },
+   "fuentes": [],
+   "sfx": "ko",
+   "n": 103
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Resultado final! ¡Cuatro a cuatro! ¡Empate técnico!",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_08_final_empate",
+    "offset": 3.0
+   },
+   "fuentes": [],
+   "sfx": "crowd",
+   "n": 104
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Empate. Que conste que el café ganó en producción, en trabajo y en honestidad.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 105
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "[sarcastic] Y el mate en historia, en precio y en amigos. Además, lo tuyo también es cafeína.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 106
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": "indignado",
+   "texto": "Y lo tuyo es cafeína con bombilla.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 107
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "Entonces que decidan ellos.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 108
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Comenta si eres team café o team mate. Y si te gustó la pelea, suscríbete. La revancha la eliges tú.",
+   "visual": {
+    "t": "endscreen"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 109
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "bastet",
+   "pose": "envivo",
+   "texto": "[laughs] Y mira el video que sigue. Chao, gatito.",
+   "visual": {
+    "t": "endscreen",
+    "cola": 14.0
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 110
+  }
+ ]
+}

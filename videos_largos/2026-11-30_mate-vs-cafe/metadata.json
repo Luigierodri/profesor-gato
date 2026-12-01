@@ -1,0 +1,220 @@
+{
+ "proyecto": "Mate vs Café (largo debate Gato vs Bastet)",
+ "fecha": "2026-11-30",
+ "titulos_opciones": [
+  "La MATEÍNA NO EXISTE 😱 MATE vs CAFÉ: la pelea DEFINITIVA",
+  "MATE vs CAFÉ: la MATEÍNA no existe (y otros 7 golpes)",
+  "MATE vs CAFÉ: la pelea DEFINITIVA con datos reales",
+  "¿CAFÉ o MATE? Los pusimos a PELEAR 8 rounds ☕🧉",
+  "MATE vs CAFÉ: ¿cuál es MEJOR? (la respuesta te va a molestar)",
+  "Pusimos a PELEAR al CAFÉ contra el MATE… y nadie ganó"
+ ],
+ "largo": {
+  "archivo": "render/mate_vs_cafe_FINAL.mp4",
+  "srt": "render/mate_vs_cafe.es.srt",
+  "miniatura": "miniaturas/miniatura_C.jpg",
+  "miniaturas_alternativas": [
+   "miniaturas/miniatura_A.jpg",
+   "miniaturas/miniatura_B.jpg"
+  ],
+  "titulo": "La MATEÍNA NO EXISTE 😱 MATE vs CAFÉ: la pelea DEFINITIVA",
+  "descripcion": "¿Mate o café? La \"mateína\" no existe: es cafeína. Y una sesión larga de mate puede sumar casi lo mismo que tres tazas de café. ☕🧉\nEl Profesor Gato (team café) y Bastet (team yerba mate) pelean 8 rounds con datos reales: historia, producción, precio, cafeína, adicción y economía.\n\nEn este video:\n• Los dos fueron PROHIBIDOS: La Meca 1511, Suecia 5 veces… y Hernandarias contra la yerba en 1616\n• Quién produce más: Brasil, Vietnam, Colombia vs Argentina, Brasil y Paraguay (y por qué Siria compra la yerba argentina)\n• Cuánto cuesta una taza en Bogotá, Ciudad de México y Buenos Aires vs una ronda de mate\n• Cafeína real por taza y por sesión de mate, límites de la EFSA y lo que dice la OMS de las bebidas muy calientes\n• La abstinencia de cafeína y el ritual del mate\n• Economía: lo que deja el café y la yerba… y lo poco que le llega al que cosecha\n• ¿Cuál es más rico? Votos en kilos: Finlandia vs Uruguay\n\nCapítulos:\n0:00 La pelea\n0:27 Los peleadores\n0:53 Round 1: Origen\n2:10 Round 2: ¿Quién lo produce?\n3:19 Round 3: ¿Cuánto cuesta?\n4:21 Round 4: Efectos en el cuerpo\n5:59 Round 5: ¿Genera adicción?\n6:51 Round 6: Economía, lo bueno\n7:50 Round 7: Economía, lo malo\n9:03 Round 8: ¿Cuál es más rico?\n9:38 Resultado final\n\nFuentes principales (todas en la lista completa del proyecto):\n• USDA FAS, Coffee: World Markets and Trade (jul 2026): https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf\n• ICO / Fairtrade / UNCTAD (productores de café): https://fairtrade.net/coffee.html\n• INYM vía Diario de Cuyo (yerba 2025): https://www.diariodecuyo.com.ar/argentina/record-historico-la-yerba-mate-alcanzo-su-mayor-nivel-de-exportacion-en-2025-1828546.html\n• Cafeína café vs mate (MDPI Beverages): https://mdpi-res.com/d_attachment/beverages/beverages-12-00112/article_deploy/beverages-12-00112.pdf\n• Heck & De Mejia 2007, J Food Sci (mateína = cafeína): https://pubmed.ncbi.nlm.nih.gov/18034743/\n• EFSA, seguridad de la cafeína (2015): https://efsa.europa.eu/en/efsajournal/pub/4102\n• IARC/OMS, bebidas muy calientes (2016): https://www.paho.org/en/news/15-6-2016-iarc-monographs-evaluate-drinking-coffee-mate-and-very-hot-beverages\n• Poole et al., BMJ 2017 (café y salud, observacional): https://pubmed.ncbi.nlm.nih.gov/29167102/\n• Juliano & Griffiths 2004 (abstinencia de cafeína): https://pubmed.ncbi.nlm.nih.gov/15448977/\n• CEPA vía BAE Negocios (lo que recibe el productor de yerba): https://www.baenegocios.com/amp/crisis-yerbatera-los-productores-reciben-solo-el-11-del-precio-final/\n• Precio de la taza en LatAm (iProfesional): https://www.iprofesional.com/economia/422572-argentina-tiene-cafe-mas-caro-de-america-latina\n• Bunn et al. 2015, Climatic Change (clima y café): https://econpapers.repec.org/RePEc:spr:climat:v:129:y:2015:i:1:p:89-101\n\nEste video es informativo y no reemplaza consejo médico.\n\n¿Team café o team mate? Te leo en los comentarios 👇\n\n#MateVsCafe #YerbaMate #Cafe #Cafeina #ProfesorGato",
+  "tags": [
+   "mate vs cafe",
+   "cafe vs mate",
+   "yerba mate",
+   "mate",
+   "café",
+   "cafeína",
+   "mateína",
+   "mateina es cafeina",
+   "cuánta cafeína tiene el mate",
+   "precio del café",
+   "economía del café",
+   "yerba mate argentina",
+   "café colombiano",
+   "Uruguay mate",
+   "abstinencia de cafeína",
+   "historia del café",
+   "historia del mate",
+   "Profesor Gato",
+   "Bastet",
+   "coffee vs yerba mate",
+   "yerba mate caffeine",
+   "coffee economics",
+   "economía",
+   "datos curiosos"
+  ],
+  "categoria": "27 (Educación)",
+  "idioma": "es",
+  "capitulos": [
+   {
+    "t": 0,
+    "titulo": "La pelea",
+    "ts": "0:00"
+   },
+   {
+    "t": 27.45,
+    "titulo": "Los peleadores",
+    "ts": "0:27"
+   },
+   {
+    "t": 53.71,
+    "titulo": "Round 1: Origen",
+    "ts": "0:53"
+   },
+   {
+    "t": 130.62,
+    "titulo": "Round 2: ¿Quién lo produce?",
+    "ts": "2:10"
+   },
+   {
+    "t": 199.48,
+    "titulo": "Round 3: ¿Cuánto cuesta?",
+    "ts": "3:19"
+   },
+   {
+    "t": 261.85,
+    "titulo": "Round 4: Efectos en el cuerpo",
+    "ts": "4:21"
+   },
+   {
+    "t": 359.15,
+    "titulo": "Round 5: ¿Genera adicción?",
+    "ts": "5:59"
+   },
+   {
+    "t": 411.72,
+    "titulo": "Round 6: Economía, lo bueno",
+    "ts": "6:51"
+   },
+   {
+    "t": 470.64,
+    "titulo": "Round 7: Economía, lo malo",
+    "ts": "7:50"
+   },
+   {
+    "t": 543.69,
+    "titulo": "Round 8: ¿Cuál es más rico?",
+    "ts": "9:03"
+   },
+   {
+    "t": 578.94,
+    "titulo": "Resultado final",
+    "ts": "9:38"
+   }
+  ],
+  "duracion_seg": 623.9,
+  "playlist": "Economía de todos los días · Profesor Gato",
+  "playlist_desc": "Lo que pagas todos los días, explicado con datos: café, mate, comida, remesas y más.",
+  "comentario_fijado": "☕🧉 ¿TEAM CAFÉ o TEAM MATE? Vota aquí abajo.\n\nDato extra que no entró en el video: Uruguay casi no cultiva yerba y aun así en 2016 fue el PRIMER importador del mundo: unos 31 millones de kilos, casi todo de Brasil (Museo Nacional de Antropología de Uruguay).",
+  "youtube_id": "nPzf9VaNVzU",
+  "url": "https://youtu.be/nPzf9VaNVzU",
+  "publicado": "2026-11-30T19:53:38",
+  "playlist_id": "PLSrc5RbulTcA",
+  "comentario_id": "ok"
+ },
+ "shorts": [
+  {
+   "id": "S1",
+   "archivo": "shorts/short_S1.mp4",
+   "titulo": "La MATEÍNA no existe 🧉☕ #Shorts",
+   "publish_at_utc": "2026-12-01T04:00:00Z",
+   "descripcion": "La \"mateína\" es cafeína, la misma molécula. Y una sesión larga de mate puede sumar casi lo mismo que tres cafés.\n\n🎬 La pelea COMPLETA (8 rounds, con datos y fuentes): {URL_LARGO}\n\n#Shorts #MateVsCafe #YerbaMate #Cafe #ProfesorGato",
+   "comentario": "🎬 Pelea completa aquí 👉 {URL_LARGO}\n¿Team café o team mate? 👇",
+   "tags": [
+    "Shorts",
+    "mate",
+    "café",
+    "yerba mate",
+    "cafeína",
+    "Profesor Gato",
+    "mate vs cafe"
+   ],
+   "youtube_id": "lIpAE5evn8M",
+   "url": "https://youtu.be/lIpAE5evn8M",
+   "comentario_ok": false,
+   "youtube_id_trabado": "QJntl4OE_IM"
+  },
+  {
+   "id": "S2",
+   "archivo": "shorts/short_S2.mp4",
+   "titulo": "¿Cuánto cuesta un MATE vs un CAFÉ? 💸 #Shorts",
+   "publish_at_utc": "2026-12-02T19:00:00Z",
+   "descripcion": "Una taza en un bar de Buenos Aires: ~3,5 USD. Una ronda de mate: ~5 centavos por persona. Hicimos las cuentas.\n\n🎬 La pelea COMPLETA (8 rounds, con datos y fuentes): {URL_LARGO}\n\n#Shorts #MateVsCafe #YerbaMate #Cafe #ProfesorGato",
+   "comentario": "🎬 Pelea completa aquí 👉 {URL_LARGO}\n¿Team café o team mate? 👇",
+   "tags": [
+    "Shorts",
+    "mate",
+    "café",
+    "yerba mate",
+    "cafeína",
+    "Profesor Gato",
+    "mate vs cafe"
+   ],
+   "youtube_id": "Q8r9lEzEVTI",
+   "url": "https://youtu.be/Q8r9lEzEVTI",
+   "comentario_ok": false
+  },
+  {
+   "id": "S3",
+   "archivo": "shorts/short_S3.mp4",
+   "titulo": "¿Qué pasa si DEJAS el café? 😵 #Shorts",
+   "publish_at_utc": "2026-12-04T19:00:00Z",
+   "descripcion": "La abstinencia de cafeína es real: empieza a las 12–24 h y puede durar hasta 9 días. Y con el mate pasa igual.\n\n🎬 La pelea COMPLETA (8 rounds, con datos y fuentes): {URL_LARGO}\n\n#Shorts #MateVsCafe #YerbaMate #Cafe #ProfesorGato",
+   "comentario": "🎬 Pelea completa aquí 👉 {URL_LARGO}\n¿Team café o team mate? 👇",
+   "tags": [
+    "Shorts",
+    "mate",
+    "café",
+    "yerba mate",
+    "cafeína",
+    "Profesor Gato",
+    "mate vs cafe"
+   ],
+   "youtube_id": "FShWr3guzQk",
+   "url": "https://youtu.be/FShWr3guzQk",
+   "comentario_ok": false
+  },
+  {
+   "id": "S4",
+   "archivo": "shorts/short_S4.mp4",
+   "titulo": "¿CAFÉ o MATE? Los votos en kilos 🗳️ #Shorts",
+   "publish_at_utc": "2026-12-07T19:00:00Z",
+   "descripcion": "Finlandia toma ~12 kg de café por persona al año. Uruguay, ~10 kg de yerba. ¿Quién gana?\n\n🎬 La pelea COMPLETA (8 rounds, con datos y fuentes): {URL_LARGO}\n\n#Shorts #MateVsCafe #YerbaMate #Cafe #ProfesorGato",
+   "comentario": "🎬 Pelea completa aquí 👉 {URL_LARGO}\n¿Team café o team mate? 👇",
+   "tags": [
+    "Shorts",
+    "mate",
+    "café",
+    "yerba mate",
+    "cafeína",
+    "Profesor Gato",
+    "mate vs cafe"
+   ],
+   "youtube_id": "YpinRM-zE14",
+   "url": "https://youtu.be/YpinRM-zE14",
+   "comentario_ok": false
+  },
+  {
+   "id": "S5",
+   "archivo": "shorts/short_S5.mp4",
+   "titulo": "¿Cuánto gana el que COSECHA tu café? #Shorts",
+   "publish_at_utc": "2026-12-09T19:00:00Z",
+   "descripcion": "Al caficultor le llega entre el 5 y el 15 % de lo que pagas. Al productor de yerba, cerca del 11 %.\n\n🎬 La pelea COMPLETA (8 rounds, con datos y fuentes): {URL_LARGO}\n\n#Shorts #MateVsCafe #YerbaMate #Cafe #ProfesorGato",
+   "comentario": "🎬 Pelea completa aquí 👉 {URL_LARGO}\n¿Team café o team mate? 👇",
+   "tags": [
+    "Shorts",
+    "mate",
+    "café",
+    "yerba mate",
+    "cafeína",
+    "Profesor Gato",
+    "mate vs cafe"
+   ],
+   "youtube_id": "mr-OZ1RBAGA",
+   "url": "https://youtu.be/mr-OZ1RBAGA",
+   "comentario_ok": false
+  }
+ ]
+}
