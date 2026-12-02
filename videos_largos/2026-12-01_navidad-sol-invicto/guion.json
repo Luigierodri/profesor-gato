@@ -1,0 +1,2002 @@
+{
+ "titulo": "Del Sol Invicto a tu aguinaldo",
+ "segmentos": [
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Roma, año trescientos cincuenta y cuatro. Un copista termina un calendario de lujo para un aristócrata.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_01_roma_354"
+   },
+   "fuentes": [
+    "N07"
+   ],
+   "sfx": null,
+   "era": "ROMA · AÑO 354",
+   "n": 1
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En la página de diciembre, junto al día veinticinco, anota una fiesta enorme: treinta carreras de carros en el circo. El motivo: el nacimiento del Invicto.",
+   "visual": {
+    "t": "img",
+    "img": "r3_cronografo",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N07"
+   ],
+   "sfx": null,
+   "era": "ROMA · AÑO 354",
+   "n": 2
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y unas páginas más adelante, en el mismo libro, aparece otra nota para ese mismo día: nació Cristo en Belén.",
+   "visual": {
+    "t": "img",
+    "img": "r0_belen_manuscrito",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N07"
+   ],
+   "sfx": null,
+   "era": "ROMA · AÑO 354",
+   "n": 3
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "bastet",
+   "pose": "asombrada",
+   "texto": "[shocked] Espera, espera. ¿El mismo día y en el mismo libro? Entonces la Navidad es robada.",
+   "visual": {
+    "t": "bastet",
+    "clip": "microphone"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "ROMA · AÑO 354",
+   "n": 4
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Esa es la pregunta de hoy. Y la respuesta es mucho más interesante que un sí o un no.",
+   "visual": {
+    "t": "estudio",
+    "clip": "ojo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "ROMA · AÑO 354",
+   "n": 5
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Del Sol Invicto a tu aguinaldo",
+   "visual": {
+    "t": "titulo"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "ROMA · AÑO 354",
+   "n": 6
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Vamos a viajar cinco mil años. Romanos, judíos, vikingos, puritanos que multaban a la gente por celebrar, el señor que inventó la tarjeta de Navidad… y tu aguinaldo.",
+   "visual": {
+    "t": "estudio",
+    "clip": "navidad"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "ROMA · AÑO 354",
+   "n": 7
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Soy el Profesor Gato. Ponte cómodo, que esta va larga.",
+   "visual": {
+    "t": "estudio",
+    "clip": "navidad"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "ROMA · AÑO 354",
+   "n": 8
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo uno. La noche más larga.",
+   "visual": {
+    "t": "cap",
+    "n": 1,
+    "nombre": "LA NOCHE MÁS LARGA"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "HACE 5.000 AÑOS",
+   "n": 9
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Antes de cualquier dios, de cualquier pesebre y de cualquier centro comercial, hay un dato astronómico. A finales de diciembre, en el hemisferio norte, llega la noche más larga del año.",
+   "visual": {
+    "t": "estudio",
+    "clip": "hablando"
+   },
+   "fuentes": [
+    "N01"
+   ],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 10
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Ese día, en Helsinki, el sol dura menos de seis horas. En Estocolmo, unas seis. Para un campesino de hace miles de años, eso no era poesía. Era miedo.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Horas de luz el día del solsticio de diciembre",
+     "unidad": "h",
+     "datos": [
+      [
+       "Helsinki",
+       5.8
+      ],
+      [
+       "Estocolmo",
+       6.1
+      ],
+      [
+       "Quito",
+       12.1
+      ],
+      [
+       "Ushuaia",
+       17.3
+      ]
+     ],
+     "fuente": "timeanddate · Wikipedia"
+    }
+   },
+   "fuentes": [
+    "N02"
+   ],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 11
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Imagínate: la comida guardada se acaba, hace frío, y el sol parece que se está apagando. Y de pronto, después de esa noche, los días empiezan a crecer otra vez.",
+   "visual": {
+    "t": "img",
+    "img": "r1_aldea_invierno",
+    "mov": "pan_right"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 12
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Ese es el origen de casi todo lo que vas a ver hoy: celebrar que la luz vuelve.",
+   "visual": {
+    "t": "estudio",
+    "clip": "asiente"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 13
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y hay una prueba hecha de piedra. En Irlanda está Newgrange, una tumba construida hace unos cinco mil doscientos años. Es más antigua que las pirámides de Egipto.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_02_newgrange"
+   },
+   "fuentes": [
+    "N03"
+   ],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 14
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Sobre la entrada tiene una pequeña ventana. Y en los amaneceres del solsticio de invierno, el sol entra por ahí y alumbra el pasillo hasta el fondo de la cámara.",
+   "visual": {
+    "t": "img",
+    "img": "r1_newgrange_interior",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N03"
+   ],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 15
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Hace cinco mil años, alguien levantó una montaña de piedra para atrapar exactamente ese rayo de luz. Así de importante era.",
+   "visual": {
+    "t": "estudio",
+    "clip": "sorprendido"
+   },
+   "fuentes": [
+    "N03"
+   ],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 16
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y no era cosa solo de Europa. En Irán, esa misma noche se celebra Yalda: la familia se queda despierta hasta el amanecer, con granadas y sandía, frutas rojas como el sol que va a volver.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_14_yalda"
+   },
+   "fuentes": [
+    "N29"
+   ],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 17
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y se leen poemas de Hafez, abriendo el libro al azar como si fuera un oráculo. La Unesco la declaró patrimonio inmaterial en dos mil veintidós, junto con Afganistán.",
+   "visual": {
+    "t": "img",
+    "img": "r1_yalda_hafez",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N29"
+   ],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 18
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En China está el Dongzhi, la fiesta del solsticio. En el norte se comen empanaditas, los dumplings, y en el sur unas bolitas dulces de arroz. Hay un dicho que asegura que es más importante que el Año Nuevo.",
+   "visual": {
+    "t": "img",
+    "img": "r1_dongzhi",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "N30"
+   ],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 19
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Irlanda, Irán, China. Pueblos que no se conocían, haciendo lo mismo la misma noche: comer juntos y esperar la luz.",
+   "visual": {
+    "t": "estudio",
+    "clip": "revela"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 20
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "Bueno, pero eso es en Irlanda. Aquí en Latinoamérica, en diciembre, lo que hay es calor.",
+   "visual": {
+    "t": "bastet",
+    "clip": "sprite",
+    "fondo": "set_bastet"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 21
+  },
+  {
+   "ronda": "C1 Noche",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Guarda esa idea, que vuelve y es una de las claves del video. Primero vamos a Roma, que ahí empieza el desorden.",
+   "visual": {
+    "t": "estudio",
+    "clip": "senala"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HACE 5.000 AÑOS",
+   "n": 22
+  },
+  {
+   "ronda": "C2 Saturnalia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo dos. Roma: la fiesta al revés.",
+   "visual": {
+    "t": "cap",
+    "n": 2,
+    "nombre": "ROMA: LA FIESTA AL REVÉS"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "ROMA · SIGLO I a.C.",
+   "n": 23
+  },
+  {
+   "ronda": "C2 Saturnalia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Diecisiete de diciembre. En Roma empieza la Saturnalia, la fiesta del dios Saturno. Y era, básicamente, el puente festivo más largo del imperio.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_03_saturnalia"
+   },
+   "fuentes": [
+    "N04"
+   ],
+   "sfx": null,
+   "era": "ROMA · SIGLO I a.C.",
+   "n": 24
+  },
+  {
+   "ronda": "C2 Saturnalia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Al principio era un solo día. Pero en tiempos de Cicerón ya duraba una semana: del diecisiete al veintitrés. Augusto intentó recortarla a tres días. Calígula, a cinco.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "¿Cuántos días duraba la Saturnalia?",
+     "unidad": "días",
+     "datos": [
+      [
+       "Lo que quería Augusto",
+       3
+      ],
+      [
+       "Lo que permitió Calígula",
+       5
+      ],
+      [
+       "Lo que hacía la gente",
+       7
+      ]
+     ],
+     "fuente": "Encyclopaedia Romana · Wikipedia"
+    }
+   },
+   "fuentes": [
+    "N04"
+   ],
+   "sfx": null,
+   "era": "ROMA · SIGLO I a.C.",
+   "n": 25
+  },
+  {
+   "ronda": "C2 Saturnalia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "¿Y la gente? Siguió celebrando siete días. Nadie le hizo caso al emperador.",
+   "visual": {
+    "t": "estudio",
+    "clip": "rie"
+   },
+   "fuentes": [
+    "N04"
+   ],
+   "sfx": null,
+   "era": "ROMA · SIGLO I a.C.",
+   "n": 26
+  },
+  {
+   "ronda": "C2 Saturnalia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Lo más loco era la inversión de roles. Los amos se ponían el gorro de los esclavos liberados, y durante esos días se podía hablar sin miedo al castigo.",
+   "visual": {
+    "t": "img",
+    "img": "r2_mundo_al_reves",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "N05"
+   ],
+   "sfx": null,
+   "era": "ROMA · SIGLO I a.C.",
+   "n": 27
+  },
+  {
+   "ronda": "C2 Saturnalia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y había regalos. Velas, y unas figuritas de cera o de barro que se compraban en un mercado especial. También regalos de broma, que el poeta Marcial dejó anotados.",
+   "visual": {
+    "t": "img",
+    "img": "r2_sigillaria",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N05"
+   ],
+   "sfx": null,
+   "era": "ROMA · SIGLO I a.C.",
+   "n": 28
+  },
+  {
+   "ronda": "C2 Saturnalia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Banquetes, regalos, velas, la ciudad entera de fiesta en diciembre. Te suena, ¿no?",
+   "visual": {
+    "t": "estudio",
+    "clip": "hablando"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "ROMA · SIGLO I a.C.",
+   "n": 29
+  },
+  {
+   "ronda": "C2 Saturnalia",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "[sarcastic] Me suena a mi familia el veinticuatro.",
+   "visual": {
+    "t": "bastet",
+    "clip": "envivo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "ROMA · SIGLO I a.C.",
+   "n": 30
+  },
+  {
+   "ronda": "C2 Saturnalia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Pero hay un detalle que casi nadie cuenta: la Saturnalia terminaba el veintitrés. No el veinticinco.",
+   "visual": {
+    "t": "estudio",
+    "clip": "pensativo"
+   },
+   "fuentes": [
+    "N04",
+    "N08"
+   ],
+   "sfx": null,
+   "era": "ROMA · SIGLO I a.C.",
+   "n": 31
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo tres. El Sol Invicto.",
+   "visual": {
+    "t": "cap",
+    "n": 3,
+    "nombre": "EL SOL INVICTO"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "ROMA · 274–354 d.C.",
+   "n": 32
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Año doscientos setenta y cuatro. El emperador Aureliano acaba de reunificar un imperio que se caía a pedazos. Y le construye en Roma un gran templo al Sol.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_04_sol_invicto"
+   },
+   "fuentes": [
+    "N06"
+   ],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 33
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "El Sol se vuelve el gran protector del emperador y del ejército. Aparece en monedas, con su corona de rayos.",
+   "visual": {
+    "t": "img",
+    "img": "r3_moneda_sol",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N06"
+   ],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 34
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Aquí viene la frase que se repite en todas las redes: que Aureliano inauguró su templo un veinticinco de diciembre.",
+   "visual": {
+    "t": "estudio",
+    "clip": "hablando"
+   },
+   "fuentes": [
+    "N06"
+   ],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 35
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Pues no hay ninguna fuente antigua que diga en qué día lo inauguró. Es una tradición, no un dato.",
+   "visual": {
+    "t": "estudio",
+    "clip": "senala"
+   },
+   "fuentes": [
+    "N06"
+   ],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 36
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Lo que sí existe es el calendario del principio, el del año trescientos cincuenta y cuatro. Ahí, el veinticinco de diciembre dice: nacimiento del Invicto, con treinta carreras.",
+   "visual": {
+    "t": "img",
+    "img": "r3_cronografo",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "N07"
+   ],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 37
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y en la lista de mártires del mismo libro: Cristo nació el veinticinco de diciembre. Es la mención más antigua que se conserva de la Navidad en esa fecha.",
+   "visual": {
+    "t": "img",
+    "img": "r0_belen_manuscrito",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "N07"
+   ],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 38
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "bastet",
+   "pose": "indignada",
+   "texto": "O sea que sí la copiaron.",
+   "visual": {
+    "t": "bastet",
+    "clip": "sprite",
+    "fondo": "set_bastet"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 39
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Calma, que aquí los historiadores se pelean de verdad. Hay dos teorías.",
+   "visual": {
+    "t": "estudio",
+    "clip": "enfasis"
+   },
+   "fuentes": [
+    "N08"
+   ],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 40
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Teoría uno: los cristianos pusieron su fiesta encima de las fiestas paganas del invierno, para competir con ellas. Es la que todo el mundo repite.",
+   "visual": {
+    "t": "img",
+    "img": "r3_teoria_paganos",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N08"
+   ],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 41
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Teoría dos, la del cálculo. Algunos cristianos antiguos creían que Jesús había sido concebido un veinticinco de marzo. Súmale nueve meses. ¿Qué te da?",
+   "visual": {
+    "t": "img",
+    "img": "r3_teoria_calculo",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N08"
+   ],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 42
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "El veinticinco de diciembre… ah, mira.",
+   "visual": {
+    "t": "bastet",
+    "clip": "microphone"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 43
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y en Oriente hicieron otra cuenta y les dio el seis de enero. Por eso hay iglesias que ponen la fiesta grande ese día.",
+   "visual": {
+    "t": "estudio",
+    "clip": "hablando"
+   },
+   "fuentes": [
+    "N08"
+   ],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 44
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "¿Cuál es la buena? Los expertos todavía no se ponen de acuerdo. Lo más probable es que pesaran las dos cosas: un cálculo teológico, y un calendario que ya estaba lleno de luz y de fiesta.",
+   "visual": {
+    "t": "estudio",
+    "clip": "pensativo"
+   },
+   "fuentes": [
+    "N08"
+   ],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 45
+  },
+  {
+   "ronda": "C3 Sol",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Así que robo, lo que se dice robo, no es. Pero tampoco cayó del cielo. Y mientras Roma discutía fechas, en Jerusalén había un pueblo que llevaba siglos encendiendo luces en invierno.",
+   "visual": {
+    "t": "estudio",
+    "clip": "navidad"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "ROMA · 274–354 d.C.",
+   "n": 46
+  },
+  {
+   "ronda": "C4 Januca",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo cuatro. Janucá, la fiesta de las luces.",
+   "visual": {
+    "t": "cap",
+    "n": 4,
+    "nombre": "JANUCÁ: LA FIESTA DE LAS LUCES"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "JERUSALÉN · 164 a.C.",
+   "n": 47
+  },
+  {
+   "ronda": "C4 Januca",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Jerusalén, año ciento sesenta y cuatro antes de Cristo. El rey Antíoco cuarto, de la dinastía griega de los seléucidas, había profanado el Templo y prohibido practicar el judaísmo.",
+   "visual": {
+    "t": "img",
+    "img": "r4_templo_profanado",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N09"
+   ],
+   "sfx": null,
+   "era": "JERUSALÉN · 164 a.C.",
+   "n": 48
+  },
+  {
+   "ronda": "C4 Januca",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Un grupo de rebeldes, los Macabeos, se levantó contra él, lo derrotó y volvió a dedicar el Templo. Fue el veinticinco de Kislev, un mes del calendario hebreo.",
+   "visual": {
+    "t": "img",
+    "img": "r4_macabeos",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "N09"
+   ],
+   "sfx": null,
+   "era": "JERUSALÉN · 164 a.C.",
+   "n": 49
+  },
+  {
+   "ronda": "C4 Januca",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Janucá significa justamente eso: dedicación. Y se celebra durante ocho noches, encendiendo una vela más cada noche.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_05_januca"
+   },
+   "fuentes": [
+    "N09"
+   ],
+   "sfx": null,
+   "era": "JERUSALÉN · 164 a.C.",
+   "n": 50
+  },
+  {
+   "ronda": "C4 Januca",
+   "quien": "gato",
+   "pose": null,
+   "texto": "La historia más famosa es la del aceite: encontraron una sola jarrita pura, que alcanzaba para un día, y la llama duró ocho.",
+   "visual": {
+    "t": "img",
+    "img": "r4_jarra_aceite",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N10"
+   ],
+   "sfx": null,
+   "era": "JERUSALÉN · 164 a.C.",
+   "n": 51
+  },
+  {
+   "ronda": "C4 Januca",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Dato curioso: ese milagro no aparece en los libros de los Macabeos. Se escribe por primera vez siglos después, en el Talmud. Con el tiempo, la fiesta pasó de recordar una victoria militar a celebrar la luz.",
+   "visual": {
+    "t": "estudio",
+    "clip": "ojo"
+   },
+   "fuentes": [
+    "N10"
+   ],
+   "sfx": null,
+   "era": "JERUSALÉN · 164 a.C.",
+   "n": 52
+  },
+  {
+   "ronda": "C4 Januca",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y como el calendario hebreo se guía por la luna, Janucá se mueve. Este año empieza al atardecer del cuatro de diciembre y termina el doce.",
+   "visual": {
+    "t": "img",
+    "img": "r4_janukia_ventana",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N11"
+   ],
+   "sfx": null,
+   "era": "JERUSALÉN · 164 a.C.",
+   "n": 53
+  },
+  {
+   "ronda": "C4 Januca",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En América Latina, la comunidad judía más grande está en Argentina: unas doscientas cincuenta mil personas. Y en Buenos Aires encienden una janukiá gigante en plena plaza pública.",
+   "visual": {
+    "t": "img",
+    "img": "r4_januca_plaza",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "N12"
+   ],
+   "sfx": null,
+   "era": "JERUSALÉN · 164 a.C.",
+   "n": 54
+  },
+  {
+   "ronda": "C4 Januca",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "Una aclaración importante: Janucá no es la Navidad judía. Es otra fiesta, con otra historia. Solo coinciden en la fecha y en las luces.",
+   "visual": {
+    "t": "bastet",
+    "clip": "envivo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "JERUSALÉN · 164 a.C.",
+   "n": 55
+  },
+  {
+   "ronda": "C4 Januca",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Exacto. Y es más antigua que la Navidad. Ahora vámonos al norte, que llegan los vikingos.",
+   "visual": {
+    "t": "estudio",
+    "clip": "asiente"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "JERUSALÉN · 164 a.C.",
+   "n": 56
+  },
+  {
+   "ronda": "C5 Norte",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo cinco. Vikingos, árboles y puritanos.",
+   "visual": {
+    "t": "cap",
+    "n": 5,
+    "nombre": "VIKINGOS, ÁRBOLES Y PURITANOS"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "EUROPA · SIGLOS X–XVII",
+   "n": 57
+  },
+  {
+   "ronda": "C5 Norte",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En el norte de Europa, los pueblos germánicos tenían su propia fiesta de invierno: el Yule, o Jól. De ahí viene la palabra que todavía se usa en Suecia o en Dinamarca para decir Navidad.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_06_yule"
+   },
+   "fuentes": [
+    "N13"
+   ],
+   "sfx": null,
+   "era": "EUROPA · SIGLOS X–XVII",
+   "n": 58
+  },
+  {
+   "ronda": "C5 Norte",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Según una saga, un rey de Noruega, Haakon el Bueno, mandó mover el Jól para que coincidiera con la Navidad cristiana. Una forma elegante de fusionar fiestas sin pelear.",
+   "visual": {
+    "t": "img",
+    "img": "r5_haakon",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N13"
+   ],
+   "sfx": null,
+   "era": "EUROPA · SIGLOS X–XVII",
+   "n": 59
+  },
+  {
+   "ronda": "C5 Norte",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Ahora, qué se hacía exactamente en el Yule original, eso los historiadores lo discuten bastante. Lo que sobrevive seguro es el nombre y la idea: fiesta grande en lo más oscuro del invierno.",
+   "visual": {
+    "t": "estudio",
+    "clip": "pensativo"
+   },
+   "fuentes": [
+    "N13"
+   ],
+   "sfx": null,
+   "era": "EUROPA · SIGLOS X–XVII",
+   "n": 60
+  },
+  {
+   "ronda": "C5 Norte",
+   "quien": "gato",
+   "pose": null,
+   "texto": "El árbol llega mucho después. Tallin y Riga se pelean el título del primer árbol público, en mil cuatrocientos cuarenta y uno y en mil quinientos diez.",
+   "visual": {
+    "t": "img",
+    "img": "r5_arbol_plaza",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "N14"
+   ],
+   "sfx": null,
+   "era": "EUROPA · SIGLOS X–XVII",
+   "n": 61
+  },
+  {
+   "ronda": "C5 Norte",
+   "quien": "gato",
+   "pose": null,
+   "texto": "La primera descripción escrita de un árbol dentro de una casa es de Estrasburgo, en mil seiscientos cinco.",
+   "visual": {
+    "t": "img",
+    "img": "r5_arbol_casa",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N14"
+   ],
+   "sfx": null,
+   "era": "EUROPA · SIGLOS X–XVII",
+   "n": 62
+  },
+  {
+   "ronda": "C5 Norte",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Pero el que lo volvió moda mundial fue un grabado de mil ochocientos cuarenta y ocho: la reina Victoria y el príncipe Alberto, que era alemán, alrededor de su árbol. Todo el mundo quiso uno igual.",
+   "visual": {
+    "t": "img",
+    "img": "r5_victoria_arbol",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N14"
+   ],
+   "sfx": null,
+   "era": "EUROPA · SIGLOS X–XVII",
+   "n": 63
+  },
+  {
+   "ronda": "C5 Norte",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y ahora, mi parte favorita. En mil seiscientos cuarenta y siete, el Parlamento de Inglaterra, dominado por los puritanos, prohibió la Navidad.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_07_puritanos"
+   },
+   "fuentes": [
+    "N15"
+   ],
+   "sfx": null,
+   "era": "EUROPA · SIGLOS X–XVII",
+   "n": 64
+  },
+  {
+   "ronda": "C5 Norte",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Decían que era una fiesta de excesos, sin base en la Biblia. Y en Massachusetts, desde mil seiscientos cincuenta y nueve, celebrar la Navidad te costaba una multa de cinco chelines.",
+   "visual": {
+    "t": "img",
+    "img": "r5_multa",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N15"
+   ],
+   "sfx": null,
+   "era": "EUROPA · SIGLOS X–XVII",
+   "n": 65
+  },
+  {
+   "ronda": "C5 Norte",
+   "quien": "bastet",
+   "pose": "asombrada",
+   "texto": "¿Multa por celebrar? ¿Y qué hacían, mandar a alguien a revisar quién estaba de fiesta?",
+   "visual": {
+    "t": "bastet",
+    "clip": "asustada"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "EUROPA · SIGLOS X–XVII",
+   "n": 66
+  },
+  {
+   "ronda": "C5 Norte",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Casi. La prohibición inglesa duró hasta mil seiscientos sesenta, y la de Massachusetts hasta mil seiscientos ochenta y uno. La Navidad sobrevivió. Pero todavía le faltaba algo para ser la de hoy.",
+   "visual": {
+    "t": "estudio",
+    "clip": "rie"
+   },
+   "fuentes": [
+    "N15"
+   ],
+   "sfx": null,
+   "era": "EUROPA · SIGLOS X–XVII",
+   "n": 67
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo seis. La Navidad moderna se inventa.",
+   "visual": {
+    "t": "cap",
+    "n": 6,
+    "nombre": "LA NAVIDAD MODERNA SE INVENTA"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 68
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Londres, diecinueve de diciembre de mil ochocientos cuarenta y tres. Charles Dickens publica Canción de Navidad, la historia del tacaño Scrooge y sus tres fantasmas.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_08_dickens"
+   },
+   "fuentes": [
+    "N16"
+   ],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 69
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Imprimieron seis mil ejemplares. Para Nochebuena ya no quedaba ninguno. Y el libro le dio a la Navidad un tono nuevo: familia, generosidad, mesa compartida.",
+   "visual": {
+    "t": "img",
+    "img": "r6_libro_dickens",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N16"
+   ],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 70
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Ese mismo año, un funcionario inglés llamado Henry Cole mandó imprimir la primera tarjeta de Navidad comercial. Costaba un chelín, que era caro, y se vendió mal. Hoy se mandan millones.",
+   "visual": {
+    "t": "img",
+    "img": "r6_tarjeta",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N17"
+   ],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 71
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y faltaba el protagonista. ¿De dónde salió Santa Claus?",
+   "visual": {
+    "t": "estudio",
+    "clip": "ojo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 72
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Empieza con San Nicolás, un obispo del siglo cuarto en Mira, en lo que hoy es Turquía, famoso por dar regalos en secreto.",
+   "visual": {
+    "t": "img",
+    "img": "r6_san_nicolas",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "N18"
+   ],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 73
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Los holandeses lo llamaban Sinterklaas. Lo llevaron a Nueva York, y ahí el nombre se deformó hasta quedar en Santa Claus.",
+   "visual": {
+    "t": "img",
+    "img": "r6_sinterklaas",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N18"
+   ],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 74
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En mil ochocientos veintitrés, un poema le dio el trineo y los renos. Y desde mil ochocientos sesenta y tres, el caricaturista Thomas Nast lo dibujó gordito, barbudo y viviendo en el Polo Norte.",
+   "visual": {
+    "t": "img",
+    "img": "r6_nast_santa",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N18"
+   ],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 75
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "Y después Coca-Cola lo pintó de rojo, ¿verdad?",
+   "visual": {
+    "t": "bastet",
+    "clip": "sprite",
+    "fondo": "set_bastet"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 76
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Ese es el mito más famoso de diciembre. Coca-Cola contrató en mil novecientos treinta y uno a un ilustrador, Haddon Sundblom, y sus anuncios hicieron popularísimo a ese Santa sonriente. Pero Santa ya vestía de rojo desde mucho antes.",
+   "visual": {
+    "t": "estudio",
+    "clip": "enfasis"
+   },
+   "fuentes": [
+    "N18"
+   ],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 77
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y un episodio que muestra el poder de esta fecha. Navidad de mil novecientos catorce, Primera Guerra Mundial. En buena parte del frente, soldados británicos y alemanes dejaron de dispararse.",
+   "visual": {
+    "t": "img",
+    "img": "r6_tregua_1914",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "N33"
+   ],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 78
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Salieron de las trincheras, se regalaron cigarrillos y comida, y aprovecharon para enterrar a sus muertos. Se habla de partidos de fútbol en tierra de nadie: hubo partiditos informales, pero el gran partido organizado no está bien documentado.",
+   "visual": {
+    "t": "estudio",
+    "clip": "triste"
+   },
+   "fuentes": [
+    "N33"
+   ],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 79
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Esa tregua no se repitió en toda la guerra.",
+   "visual": {
+    "t": "estudio",
+    "clip": "serio"
+   },
+   "fuentes": [
+    "N33"
+   ],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 80
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y la lista de fiestas de diciembre sigue creciendo. En mil novecientos sesenta y seis, en Estados Unidos, el profesor Maulana Karenga creó Kwanzaa: siete días, del veintiséis de diciembre al primero de enero, con una vela por noche y un principio por día, como la unidad o el trabajo colectivo.",
+   "visual": {
+    "t": "img",
+    "img": "r6_kwanzaa",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N31"
+   ],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 81
+  },
+  {
+   "ronda": "C6 Moderna",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Así que la Navidad de las películas, con nieve, árbol, tarjetas y Santa, es en buena parte un invento del siglo diecinueve. Y es un invento del norte. Que nos lleva directo a la pregunta de Bastet.",
+   "visual": {
+    "t": "estudio",
+    "clip": "hablando"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LONDRES · NUEVA YORK · SIGLO XIX",
+   "n": 82
+  },
+  {
+   "ronda": "C7 Sur",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo siete. ¿Y si diciembre es verano?",
+   "visual": {
+    "t": "cap",
+    "n": 7,
+    "nombre": "¿Y SI DICIEMBRE ES VERANO?"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "HEMISFERIO SUR",
+   "n": 83
+  },
+  {
+   "ronda": "C7 Sur",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Mientras en Helsinki el sol dura menos de seis horas, en Ushuaia, en la punta sur de Argentina, ese mismo día tiene más de diecisiete horas de luz. Es el día más largo del año.",
+   "visual": {
+    "t": "img",
+    "img": "r7_mapa_hemisferios",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N01",
+    "N02"
+   ],
+   "sfx": null,
+   "era": "HEMISFERIO SUR",
+   "n": 84
+  },
+  {
+   "ronda": "C7 Sur",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Por eso en Buenos Aires, en Santiago, en Río o en Sídney, la Navidad se pasa con calor, ventilador, piscina o playa… y con un Papá Noel sudando debajo del abrigo de piel.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_10_navidad_playa"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HEMISFERIO SUR",
+   "n": 85
+  },
+  {
+   "ronda": "C7 Sur",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "[laughs] Pobre señor.",
+   "visual": {
+    "t": "bastet",
+    "clip": "envivo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HEMISFERIO SUR",
+   "n": 86
+  },
+  {
+   "ronda": "C7 Sur",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y aquí viene lo bonito. Los pueblos del sur también celebraban el regreso del sol. Pero lo hacían en junio, que es su invierno.",
+   "visual": {
+    "t": "estudio",
+    "clip": "revela"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HEMISFERIO SUR",
+   "n": 87
+  },
+  {
+   "ronda": "C7 Sur",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Los incas tenían el Inti Raymi, la fiesta del Sol, en el solsticio de invierno andino: el veinticuatro de junio, en Cusco. Viene del siglo quince, de la época de Pachacútec.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_11_inti_raymi"
+   },
+   "fuentes": [
+    "N20"
+   ],
+   "sfx": null,
+   "era": "HEMISFERIO SUR",
+   "n": 88
+  },
+  {
+   "ronda": "C7 Sur",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Los españoles la prohibieron. Y desde mil novecientos cuarenta y cuatro se vuelve a representar cada año en Sacsayhuamán.",
+   "visual": {
+    "t": "img",
+    "img": "r7_sacsayhuaman",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "N20"
+   ],
+   "sfx": null,
+   "era": "HEMISFERIO SUR",
+   "n": 89
+  },
+  {
+   "ronda": "C7 Sur",
+   "quien": "gato",
+   "pose": null,
+   "texto": "¿Te das cuenta? Es la misma idea de Newgrange: celebrar que la luz vuelve. Solo que en el sur eso pasa en junio. La Navidad en diciembre es un calendario del norte que llegó en barco.",
+   "visual": {
+    "t": "estudio",
+    "clip": "sorprendido"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HEMISFERIO SUR",
+   "n": 90
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo ocho. Cómo lo celebramos nosotros.",
+   "visual": {
+    "t": "cap",
+    "n": 8,
+    "nombre": "CÓMO LO CELEBRAMOS NOSOTROS"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 91
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y aun así, Latinoamérica agarró esa Navidad del norte y la volvió suya. Hagamos el recorrido.",
+   "visual": {
+    "t": "estudio",
+    "clip": "navidad"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 92
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En México están las posadas, del dieciséis al veinticuatro de diciembre: se recrea a María y José pidiendo alojamiento, con cantos, ponche y piñata.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_12_posada"
+   },
+   "fuentes": [
+    "N21"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 93
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Su origen se liga al convento de Acolman, donde en mil quinientos ochenta y siete un fraile agustino consiguió permiso del papa para celebrar las misas de aguinaldo.",
+   "visual": {
+    "t": "img",
+    "img": "r8_acolman",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N21"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 94
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En Colombia, en esas mismas fechas, se reza la Novena de Aguinaldos. Y lo curioso: la escribió un fraile de Quito, en el siglo dieciocho.",
+   "visual": {
+    "t": "img",
+    "img": "r8_novena",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "N22"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 95
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "bastet",
+   "pose": "indignada",
+   "texto": "¿Un ecuatoriano? Eso no se lo digas a un colombiano en diciembre.",
+   "visual": {
+    "t": "bastet",
+    "clip": "microphone"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 96
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Antes de eso, el siete de diciembre, Colombia prende el Día de las Velitas: velas y faroles en las calles, en la víspera de la Inmaculada Concepción, un dogma que se proclamó en mil ochocientos cincuenta y cuatro.",
+   "visual": {
+    "t": "img",
+    "img": "r8_velitas",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N23"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 97
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En Venezuela, diciembre huele a hallaca: masa de maíz rellena de guiso y envuelta en hoja de plátano. Hacerlas es un trabajo de toda la familia, en cadena, y el país ya inició el trámite para pedir que la Unesco la reconozca como patrimonio.",
+   "visual": {
+    "t": "img",
+    "img": "r8_hallacas",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "N32"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 98
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y Puerto Rico presume la Navidad más larga del mundo: parrandas que van de casa en casa cantando hasta el amanecer, desde noviembre hasta las Fiestas de la Calle San Sebastián, ya en enero.",
+   "visual": {
+    "t": "img",
+    "img": "r8_parranda",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "N35"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 99
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En Perú, el panetón es casi religión: comen más de un kilo por persona al año. Más que en Italia, que es de donde viene.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Panetón por persona al año",
+     "unidad": "kg",
+     "datos": [
+      [
+       "Perú",
+       1.3
+      ],
+      [
+       "Italia",
+       1.2
+      ]
+     ],
+     "fuente": "Nestlé Perú vía La República"
+    }
+   },
+   "fuentes": [
+    "N24"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 100
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Para cerrar el año están las doce uvas a medianoche, que llegaron de España. Su origen se discute: hay crónicas de Madrid en la década de mil ochocientos ochenta, y una cosecha que sobró en Alicante en mil novecientos nueve la volvió costumbre.",
+   "visual": {
+    "t": "img",
+    "img": "r8_uvas",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N25"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 101
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y todavía falta el seis de enero, los Reyes Magos, que en muchos países es el día de los regalos. Y los ortodoxos, que celebran la Navidad el siete de enero: unos doscientos cincuenta millones de cristianos.",
+   "visual": {
+    "t": "img",
+    "img": "r8_reyes",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "N19"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 102
+  },
+  {
+   "ronda": "C8 LatAm",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Diciembre en Latinoamérica no es una fiesta. Es una temporada entera. Y eso tiene un costo… y un negocio.",
+   "visual": {
+    "t": "estudio",
+    "clip": "hablando"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "AMÉRICA LATINA · HOY",
+   "n": 103
+  },
+  {
+   "ronda": "C9 Economia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo nueve. El negocio de la luz.",
+   "visual": {
+    "t": "cap",
+    "n": 9,
+    "nombre": "EL NEGOCIO DE LA LUZ"
+   },
+   "fuentes": [],
+   "sfx": "coins",
+   "era": "LA ECONOMÍA · 2025",
+   "n": 104
+  },
+  {
+   "ronda": "C9 Economia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En Estados Unidos, las compras de noviembre y diciembre del año pasado pasaron por primera vez el billón de dólares. Un millón de millones.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "numero",
+     "titulo": "Compras de fin de año en EE.UU. (nov–dic 2025)",
+     "unidad": "billón de USD",
+     "datos": [
+      [
+       "primera vez en la historia",
+       1.0
+      ]
+     ],
+     "fuente": "NRF 2026"
+    }
+   },
+   "fuentes": [
+    "N26"
+   ],
+   "sfx": "coins",
+   "era": "LA ECONOMÍA · 2025",
+   "n": 105
+  },
+  {
+   "ronda": "C9 Economia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Por eso las tiendas pasan el año entero esperando diciembre.",
+   "visual": {
+    "t": "estudio",
+    "clip": "dinero"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 106
+  },
+  {
+   "ronda": "C9 Economia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y el marketing hasta puede inventar tradiciones. En Japón, en mil novecientos setenta y cuatro, una cadena de pollo frito lanzó la campaña Kentucky para Navidad. Hoy, comer pollo frito en Nochebuena es costumbre allá, y es el día de más ventas del año para la cadena.",
+   "visual": {
+    "t": "img",
+    "img": "r9_pollo_japon",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "N34"
+   ],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 107
+  },
+  {
+   "ronda": "C9 Economia",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "[laughs] Pollo frito en Navidad. Esa tradición sí la apruebo.",
+   "visual": {
+    "t": "bastet",
+    "clip": "envivo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 108
+  },
+  {
+   "ronda": "C9 Economia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En América Latina, el motor se llama aguinaldo. En México, la ley obliga a pagar al menos quince días de salario antes del veinte de diciembre. En Brasil existe el décimo tercer sueldo. En Argentina, el medio aguinaldo. En Colombia, la prima.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Salario extra de fin de año (días)",
+     "unidad": "días",
+     "datos": [
+      [
+       "México (mínimo)",
+       15
+      ],
+      [
+       "Colombia (prima)",
+       15
+      ],
+      [
+       "Argentina (½ aguinaldo)",
+       15
+      ],
+      [
+       "Brasil (13º sueldo)",
+       30
+      ]
+     ],
+     "fuente": "PROFEDET · Bloomberg Línea"
+    }
+   },
+   "fuentes": [
+    "N27"
+   ],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 109
+  },
+  {
+   "ronda": "C9 Economia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Es plata que entra justo cuando se dispara el gasto: regalos, cenas, viajes y ropa para el treinta y uno.",
+   "visual": {
+    "t": "img",
+    "img": "r9_mercado_diciembre",
+    "mov": "pan_right"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 110
+  },
+  {
+   "ronda": "C9 Economia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y del norte también llega dinero. Las remesas a México bajaron casi cinco por ciento el año pasado, pero en diciembre crecieron casi dos por ciento. En diciembre, la familia que está lejos también quiere estar presente.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Remesas a México: cambio anual",
+     "unidad": "%",
+     "datos": [
+      [
+       "Todo 2025 (bajaron)",
+       4.6
+      ],
+      [
+       "Diciembre (subieron)",
+       1.9
+      ]
+     ],
+     "fuente": "Banxico"
+    }
+   },
+   "fuentes": [
+    "N28"
+   ],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 111
+  },
+  {
+   "ronda": "C9 Economia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "El problema es enero. Nos gastamos el aguinaldo, a veces más de lo que tenemos, y la tarjeta de crédito pasa la cuenta en la famosa cuesta de enero.",
+   "visual": {
+    "t": "estudio",
+    "clip": "serio"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 112
+  },
+  {
+   "ronda": "C9 Economia",
+   "quien": "bastet",
+   "pose": "triste",
+   "texto": "[sigh] La cuesta de enero sí que es una tradición milenaria.",
+   "visual": {
+    "t": "bastet",
+    "clip": "sprite",
+    "fondo": "set_bastet"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 113
+  },
+  {
+   "ronda": "C9 Economia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Esa la inventamos nosotros solitos. Sin ayuda de los romanos.",
+   "visual": {
+    "t": "estudio",
+    "clip": "rie"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 114
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Entonces, ¿la Navidad es robada? No exactamente. Es una mezcla.",
+   "visual": {
+    "t": "estudio",
+    "clip": "navidad"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 115
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Tiene un cálculo de los primeros cristianos, la fiesta al revés de los romanos, el nombre de los vikingos, el árbol de los alemanes, el Santa de Nueva York, la tarjeta de un inglés… y el aguinaldo de tu jefe.",
+   "visual": {
+    "t": "img",
+    "img": "r10_collage",
+    "mov": "zoom_out"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 116
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Pero debajo de todo hay algo mucho más viejo. Hace cinco mil años, en la noche más larga, alguien se juntó con los suyos para esperar que volviera la luz.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_13_final"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 117
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Romanos, judíos, incas, vikingos, posadas, novenas. Cambian los nombres y cambian las fechas. La idea es la misma: no pasar la oscuridad solos.",
+   "visual": {
+    "t": "estudio",
+    "clip": "navidad"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 118
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "bastet",
+   "pose": "triste",
+   "texto": "Eso estuvo bonito, gatito. Casi lloro.",
+   "visual": {
+    "t": "bastet",
+    "clip": "envivo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 119
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Cuéntame en los comentarios cómo se celebra diciembre en tu país, y qué tradición te parece la más rara. Si te gustó el viaje, suscríbete. Felices fiestas, celebres lo que celebres.",
+   "visual": {
+    "t": "endscreen"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 120
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "[laughs] Y no te gastes todo el aguinaldo. Nos vemos.",
+   "visual": {
+    "t": "endscreen",
+    "cola": 14.0
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 121
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# Pesados: se quedan en el disco local (el repo no usa LFS ni bucket; misma política que el resto de largos)
+assets/
+render/
+render_draft/
+shorts/
+miniaturas/bg_*.png
+*.log
+__pycache__/

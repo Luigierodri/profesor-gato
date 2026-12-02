@@ -1,0 +1,205 @@
+{
+ "proyecto": "Del Sol Invicto a tu aguinaldo (largo Navidad)",
+ "fecha": "2026-12-01",
+ "titulos_opciones": [
+  "¿La NAVIDAD es ROBADA? Del SOL INVICTO a tu AGUINALDO",
+  "¿Por qué TODO el mundo hace FIESTA en diciembre?",
+  "La NAVIDAD no empezó con Santa: 5.000 años de fiestas",
+  "Sol Invicto, Janucá y Navidad: la historia que NO te contaron",
+  "PROHIBIERON la Navidad (y otras cosas de diciembre que no sabías)"
+ ],
+ "largo": {
+  "archivo": "render/navidad_FINAL.mp4",
+  "srt": "render/navidad_sol_invicto.es.srt",
+  "miniatura": "miniaturas/miniatura_A.jpg",
+  "miniaturas_alternativas": [
+   "miniaturas/miniatura_B.jpg",
+   "miniaturas/miniatura_C.jpg"
+  ],
+  "titulo": "¿La NAVIDAD es ROBADA? Del SOL INVICTO a tu AGUINALDO",
+  "descripcion": "¿La Navidad es robada? En Roma, en el año 354, el MISMO calendario marcaba el 25 de diciembre como \"nacimiento del Invicto\"… y como el día en que nació Cristo. 🎄☀️🕎\nEl Profesor Gato te lleva en un viaje de 5.000 años: Newgrange, Saturnalia, el Sol Invicto, Janucá, el Yule vikingo, los puritanos que PROHIBIERON la Navidad, Dickens, el verdadero origen de Santa Claus, el Inti Raymi del sur, las posadas, la novena, el panetón… y tu aguinaldo.\n\nCapítulos:\n0:00 Roma, año 354\n0:53 La noche más larga\n3:02 Roma: la fiesta al revés (Saturnalia)\n4:08 El Sol Invicto y el 25 de diciembre\n6:02 Janucá, la fiesta de las luces\n7:32 Vikingos, árboles y puritanos\n9:21 La Navidad moderna se inventa\n11:51 ¿Y si diciembre es verano?\n12:58 Cómo lo celebramos en Latinoamérica\n15:05 El negocio de la luz\n16:37 Entonces, ¿qué celebramos?\n\nLo que vas a aprender:\n• Por qué casi todas las culturas hacen fiesta en la noche más larga (y por qué en el sur es en junio)\n• Las dos teorías reales sobre el 25 de diciembre (sin mitos de redes)\n• Janucá: qué celebra de verdad y por qué cambia de fecha\n• Coca-Cola NO inventó a Santa ni su traje rojo\n• Cómo se celebra en México, Colombia, Venezuela, Perú, Argentina y más\n• El negocio de diciembre: el billón de dólares de EE.UU., el aguinaldo y las remesas\n\nFuentes principales:\n• Chronograph of 354: https://en.wikipedia.org/wiki/Chronograph_of_354\n• Nothaft (Oxford) — teoría del cálculo: https://www.history.ox.ac.uk/node/251041\n• National Geographic — Saturnalia y Sol Invicto: https://www.nationalgeographic.com/history/article/christmas-jesus-birthday-ancient-rome-saturnalia-sol-invictus\n• Encyclopaedia Romana (U. Chicago) — Saturnalia: https://penelope.uchicago.edu/encyclopaedia_romana/calendar/saturnalia.html\n• Britannica — Janucá: https://www.britannica.com/topic/Hanukkah\n• Newgrange (Nature 1989): https://ui.adsabs.harvard.edu/abs/1989Natur.337..343R/abstract\n• UNESCO — Yalda: https://ich.unesco.org/en/RL/yalda-chella-01877\n• History.com — la Navidad prohibida en Massachusetts: https://www.history.com/news/when-massachusetts-banned-christmas\n• Library of Congress — Dickens 1843: https://blogs.loc.gov/loc/2015/12/highlighting-the-holidays-a-tale-of-two-publishings/\n• Coca-Cola FAQ — ¿inventó a Santa?: https://www.coca-cola.com/gb/en/about-us/faq/did-coca-cola-create-santa-claus-0\n• Inti Raymi: https://en.wikipedia.org/wiki/Inti_Raymi\n• NRF — ventas de fin de año 2025: https://nrf.com/media-center/press-releases/nrf-expects-holiday-sales-to-surpass-1-trillion-for-the-first-time-in-2025\n• Bloomberg Línea — aguinaldos en LatAm: https://www.bloomberglinea.com/latinoamerica/cuanto-y-cuando-pagan-los-aguinaldos-o-primas-en-los-paises-de-latam/\n\n¿Cómo se celebra diciembre en tu país? Te leo en los comentarios 👇\n\n#Navidad #SolInvicto #Januca #HistoriaDeLaNavidad #ProfesorGato",
+  "tags": [
+   "historia de la navidad",
+   "navidad robada",
+   "sol invicto",
+   "sol invictus",
+   "saturnalia",
+   "janucá",
+   "hanukkah",
+   "25 de diciembre",
+   "origen de la navidad",
+   "santa claus origen",
+   "coca cola santa claus",
+   "inti raymi",
+   "solsticio de invierno",
+   "yule",
+   "posadas",
+   "novena de aguinaldos",
+   "aguinaldo",
+   "navidad en latinoamérica",
+   "Profesor Gato",
+   "history of christmas",
+   "why december 25",
+   "economía de la navidad"
+  ],
+  "categoria": "27 (Educación)",
+  "idioma": "es",
+  "capitulos": [
+   {
+    "t": 0,
+    "titulo": "Roma, año 354",
+    "ts": "0:00"
+   },
+   {
+    "t": 53.22,
+    "titulo": "La noche más larga",
+    "ts": "0:53"
+   },
+   {
+    "t": 182.53,
+    "titulo": "Roma: la fiesta al revés (Saturnalia)",
+    "ts": "3:02"
+   },
+   {
+    "t": 248.4,
+    "titulo": "El Sol Invicto y el 25 de diciembre",
+    "ts": "4:08"
+   },
+   {
+    "t": 362.02,
+    "titulo": "Janucá, la fiesta de las luces",
+    "ts": "6:02"
+   },
+   {
+    "t": 452.34,
+    "titulo": "Vikingos, árboles y puritanos",
+    "ts": "7:32"
+   },
+   {
+    "t": 561.69,
+    "titulo": "La Navidad moderna se inventa",
+    "ts": "9:21"
+   },
+   {
+    "t": 711.05,
+    "titulo": "¿Y si diciembre es verano?",
+    "ts": "11:51"
+   },
+   {
+    "t": 778.36,
+    "titulo": "Cómo lo celebramos en Latinoamérica",
+    "ts": "12:58"
+   },
+   {
+    "t": 905.74,
+    "titulo": "El negocio de la luz",
+    "ts": "15:05"
+   },
+   {
+    "t": 997.03,
+    "titulo": "Entonces, ¿qué celebramos?",
+    "ts": "16:37"
+   }
+  ],
+  "duracion_seg": 1067.5,
+  "playlist": "Historias del mundo · Profesor Gato",
+  "playlist_desc": "Viajes por la historia con datos: de dónde vienen las fiestas, las costumbres y lo que hoy damos por normal.",
+  "comentario_fijado": "🎄🕎☀️ ¿Cómo se celebra diciembre en tu país? ¿Y cuál tradición te parece la más rara?\n\nDato extra que no entró: en Etiopía y en Egipto, la Navidad es feriado el 7 de ENERO (calendario juliano). Así que en el mundo hay Navidad dos veces. Fuente: timeanddate.",
+  "publish_at_utc": "2026-12-02T18:00:00Z",
+  "youtube_id": "BqbplZqN8Cg",
+  "url": "https://youtu.be/BqbplZqN8Cg",
+  "playlist_id": "PLXd5oGyeerB4"
+ },
+ "shorts": [
+  {
+   "id": "S1",
+   "archivo": "shorts/short_S1.mp4",
+   "titulo": "¿La NAVIDAD es ROBADA? 🎄☀️ #Shorts",
+   "publish_at_utc": "2026-12-02T23:00:00Z",
+   "descripcion": "En Roma, el mismo calendario del año 354 marca el 25 de diciembre como nacimiento del Invicto… y de Cristo. ¿Copia o cálculo? Hay dos teorías.\n\n🎬 El viaje COMPLETO (5.000 años de fiestas, con fuentes): {URL_LARGO}\n\n#Shorts #Navidad #Historia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cómo se celebra en tu país? 👇",
+   "tags": [
+    "Shorts",
+    "navidad",
+    "historia",
+    "sol invicto",
+    "janucá",
+    "Profesor Gato"
+   ],
+   "youtube_id": "cn1L8Drcj3A",
+   "url": "https://youtu.be/cn1L8Drcj3A"
+  },
+  {
+   "id": "S2",
+   "archivo": "shorts/short_S2.mp4",
+   "titulo": "PROHIBIERON la Navidad 🚫🎄 #Shorts",
+   "publish_at_utc": "2026-12-03T19:00:00Z",
+   "descripcion": "En 1647 Inglaterra prohibió la Navidad, y en Massachusetts celebrarla costaba una multa de 5 chelines.\n\n🎬 El viaje COMPLETO (5.000 años de fiestas, con fuentes): {URL_LARGO}\n\n#Shorts #Navidad #Historia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cómo se celebra en tu país? 👇",
+   "tags": [
+    "Shorts",
+    "navidad",
+    "historia",
+    "sol invicto",
+    "janucá",
+    "Profesor Gato"
+   ],
+   "youtube_id": "kK6YGisIAaI",
+   "url": "https://youtu.be/kK6YGisIAaI"
+  },
+  {
+   "id": "S3",
+   "archivo": "shorts/short_S3.mp4",
+   "titulo": "¿COCA-COLA inventó a SANTA? 🎅 #Shorts",
+   "publish_at_utc": "2026-12-05T19:00:00Z",
+   "descripcion": "San Nicolás, Sinterklaas, Thomas Nast… y el mito del traje rojo de Coca-Cola.\n\n🎬 El viaje COMPLETO (5.000 años de fiestas, con fuentes): {URL_LARGO}\n\n#Shorts #Navidad #Historia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cómo se celebra en tu país? 👇",
+   "tags": [
+    "Shorts",
+    "navidad",
+    "historia",
+    "sol invicto",
+    "janucá",
+    "Profesor Gato"
+   ],
+   "youtube_id": "VFg_FoUhOok",
+   "url": "https://youtu.be/VFg_FoUhOok"
+  },
+  {
+   "id": "S4",
+   "archivo": "shorts/short_S4.mp4",
+   "titulo": "Navidad en VERANO ☀️🎄 #Shorts",
+   "publish_at_utc": "2026-12-08T19:00:00Z",
+   "descripcion": "En el sur, diciembre es verano. Y los incas celebraban el regreso del sol en junio: el Inti Raymi.\n\n🎬 El viaje COMPLETO (5.000 años de fiestas, con fuentes): {URL_LARGO}\n\n#Shorts #Navidad #Historia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cómo se celebra en tu país? 👇",
+   "tags": [
+    "Shorts",
+    "navidad",
+    "historia",
+    "sol invicto",
+    "janucá",
+    "Profesor Gato"
+   ],
+   "youtube_id": "sbTkmt67XzI",
+   "url": "https://youtu.be/sbTkmt67XzI"
+  },
+  {
+   "id": "S5",
+   "archivo": "shorts/short_S5.mp4",
+   "titulo": "¿Y tu AGUINALDO? 💸 #Shorts",
+   "publish_at_utc": "2026-12-10T19:00:00Z",
+   "descripcion": "México, Colombia, Argentina y Brasil pagan salario extra en diciembre… y luego llega la cuesta de enero.\n\n🎬 El viaje COMPLETO (5.000 años de fiestas, con fuentes): {URL_LARGO}\n\n#Shorts #Navidad #Historia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cómo se celebra en tu país? 👇",
+   "tags": [
+    "Shorts",
+    "navidad",
+    "historia",
+    "sol invicto",
+    "janucá",
+    "Profesor Gato"
+   ],
+   "youtube_id": "AgKHFYvW1Ec",
+   "url": "https://youtu.be/AgKHFYvW1Ec"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "proyecto": "La noche de las velitas (largo Velitas)",
+ "fecha": "2026-12-07",
+ "titulos_opciones": [
+  "¿Por qué COLOMBIA prende VELITAS? La noche que ROMA no durmió",
+  "El 7 de diciembre NO es colombiano (y casi nadie lo sabe)",
+  "¿Por qué prendemos VELITAS el 7 de diciembre? La historia REAL",
+  "Una PELEA de 600 AÑOS terminó en tus VELITAS",
+  "La noche de las VELITAS: de Roma 1854 a tu andén"
+ ],
+ "largo": {
+  "archivo": "render/velitas_FINAL.mp4",
+  "srt": "render/velitas.es.srt",
+  "publish_at_utc": "2026-12-04T18:00:00Z",
+  "miniatura": "miniaturas/miniatura_A.jpg",
+  "miniaturas_alternativas": [
+   "miniaturas/miniatura_B.jpg",
+   "miniaturas/miniatura_C.jpg"
+  ],
+  "titulo": "¿Por qué COLOMBIA prende VELITAS? La noche que ROMA no durmió",
+  "descripcion": "¿Por qué el 7 de diciembre medio país se sienta en el andén a prender velitas? La respuesta empieza en Roma, la noche del 7 de diciembre de 1854… y en una pelea de casi 600 años. 🕯️🇨🇴\nEl Profesor Gato y Bastet te cuentan todo: el dogma de la Inmaculada, franciscanos contra dominicos, Sevilla 1613, por qué una VELA (y la química de Faraday), el primer bombillo eléctrico de Bogotá —que se probó justo un 7 de diciembre—, la Gritería de Nicaragua, la Quema del Diablo en Guatemala, Panamá, Caacupé, Lyon, Quimbaya, Villa de Leyva, los alumbrados de Medellín, cuánta plata mueve la noche… y la parte oscura: la pólvora.\n\nCapítulos:\n0:00 7 de diciembre, 7 de la noche\n0:47 La noche que Roma no durmió (1854)\n2:01 Una pelea de 600 años\n3:51 ¿Por qué una vela? (y el primer bombillo de Bogotá)\n6:46 La misma noche en otros países\n9:26 La noche de las velitas en Colombia\n11:01 Lo que mueve una velita\n11:54 La parte oscura: la pólvora\n13:16 Entonces, ¿qué celebramos?\n\nLo que vas a aprender:\n• Qué se celebra de verdad el 7 de diciembre (no es Navidad)\n• La pelea de siglos detrás del dogma de 1854\n• Por qué una vela y no otra cosa (y por qué en el ecuador diciembre NO es la noche más larga)\n• Cómo se vive la misma noche en Nicaragua, Guatemala, Panamá, Paraguay, Roma y Francia\n• Cuántas velas se venden en Colombia y cuánto se mueve ese puente\n• Los quemados con pólvora: los números del INS\n\nFuentes principales:\n• Wikipedia — Day of the Little Candles: https://en.wikipedia.org/wiki/Day_of_the_Little_Candles\n• Semana — por qué se celebra el Día de Velitas: https://www.semana.com/cultura/articulo/por-que-se-celebra-el-dia-de-velitas/549786\n• El Colombiano — origen de las velitas: https://www.elcolombiano.com/tendencias/por-que-se-celebra-el-dia-de-las-velitas-AI19556363\n• Dialnet — la controversia inmaculista: https://dialnet.unirioja.es/descarga/articulo/3040084.pdf\n• Royal Society of Chemistry — Faraday y la vela: https://edu.rsc.org/feature/the-chemistry-of-candles/3007566.article\n• Turismo Roma — Columna de la Inmaculada: https://www.turismoroma.it/it/luoghi/colonna-dellimmacolata\n• La Prensa (Nicaragua) — La Gritería: https://www.laprensani.com/2021/12/07/opinion/2920079-164-anos-de-la-griteria\n• Prensa Libre — Quema del Diablo: https://www.prensalibre.com/guatemala/comunitario/cuando-es-la-quema-del-diablo-en-guatemala/\n• Hérodote — Lyon, 8 de diciembre de 1852: https://www.herodote.net/almanach-ID-3212.php\n• Radio Nacional — Quimbaya: https://radionacional.co/cultura/tradiciones/dia-de-velitas-el-festival-de-velas-y-faroles-de-quimbaya-quindio\n• Alcaldía de Medellín — alumbrados: https://www.medellin.gov.co/es/sala-de-prensa/noticias/con-ocho-millones-de-bombillas-led-epm-encendio-los-alumbrados-en-navidad-medellin-te-quiere/\n• La República — velas en diciembre: https://www.larepublica.co/empresas/durante-la-temporada-decembrina-en-el-pais-se-venden-mas-de-240-millones-de-velas-4013940\n• Museo de Bogotá — alumbrado de la capital: https://bogota.gov.co/mi-ciudad/bogota-en-historias/historia-de-la-capital-vista-desde-un-recorrido-por-el-museo-de-bogota\n• Ley 670 de 2001: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4160\n\nSi vas a usar pólvora: no se la des a niños. Ninguna tradición vale una mano.\n\n¿Cómo celebras tú las velitas? ¿De qué color las prendes? Te leo 👇\n\n#DiaDeVelitas #Velitas #Colombia #7DeDiciembre #ProfesorGato",
+  "tags": [
+   "día de las velitas",
+   "velitas",
+   "7 de diciembre",
+   "noche de velitas",
+   "por qué se prenden velitas",
+   "inmaculada concepción",
+   "colombia",
+   "navidad en colombia",
+   "la gritería",
+   "quema del diablo",
+   "fête des lumières",
+   "lyon",
+   "quimbaya festival de velas",
+   "alumbrados medellín",
+   "villa de leyva festival de luces",
+   "pólvora",
+   "quemados por pólvora",
+   "Profesor Gato",
+   "historia de colombia",
+   "tradiciones colombianas",
+   "day of the little candles"
+  ],
+  "categoria": "27 (Educación)",
+  "idioma": "es",
+  "capitulos": [
+   {
+    "t": 0,
+    "titulo": "7 de diciembre, 7 de la noche",
+    "ts": "0:00"
+   },
+   {
+    "t": 47.79,
+    "titulo": "La noche que Roma no durmió (1854)",
+    "ts": "0:47"
+   },
+   {
+    "t": 121.53,
+    "titulo": "Una pelea de 600 años",
+    "ts": "2:01"
+   },
+   {
+    "t": 231.61,
+    "titulo": "¿Por qué una vela? (y el primer bombillo de Bogotá)",
+    "ts": "3:51"
+   },
+   {
+    "t": 406.46,
+    "titulo": "La misma noche en otros países",
+    "ts": "6:46"
+   },
+   {
+    "t": 566.64,
+    "titulo": "La noche de las velitas en Colombia",
+    "ts": "9:26"
+   },
+   {
+    "t": 661.53,
+    "titulo": "Lo que mueve una velita",
+    "ts": "11:01"
+   },
+   {
+    "t": 714.92,
+    "titulo": "La parte oscura: la pólvora",
+    "ts": "11:54"
+   },
+   {
+    "t": 796.24,
+    "titulo": "Entonces, ¿qué celebramos?",
+    "ts": "13:16"
+   }
+  ],
+  "duracion_seg": 854.5,
+  "playlist": "Historias del mundo · Profesor Gato",
+  "playlist_desc": "Viajes por la historia con datos: de dónde vienen las fiestas, las costumbres y lo que hoy damos por normal.",
+  "comentario_fijado": "🕯️ ¿Cómo celebras tú las velitas? ¿En el andén, en la ventana, con natilla? ¿De qué color las prendes?\n\nDato extra: el primer ensayo de luz eléctrica en Bogotá fue la noche del 7 de diciembre de 1889. La ciudad estrenó bombillo la misma noche de las velas. Fuente: Museo de Bogotá."
+ },
+ "shorts": [
+  {
+   "id": "S2",
+   "archivo": "shorts/short_S2.mp4",
+   "titulo": "El 1er BOMBILLO de Bogotá se prendió… ¿un 7 de diciembre? 💡 #Shorts",
+   "publish_at_utc": "2026-12-05T23:00:00Z",
+   "descripcion": "La noche del 7 de diciembre de 1889 se probó la luz eléctrica en Bogotá. La misma noche de las velitas.\n\n🎬 La historia COMPLETA de las velitas (con fuentes): {URL_LARGO}\n\n#Shorts #Velitas #Colombia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cómo se celebra en tu país? 👇",
+   "tags": [
+    "Shorts",
+    "velitas",
+    "día de las velitas",
+    "7 de diciembre",
+    "colombia",
+    "Profesor Gato"
+   ]
+  },
+  {
+   "id": "S4",
+   "archivo": "shorts/short_S4.mp4",
+   "titulo": "LYON también prende VELITAS 🇫🇷🕯️ #Shorts",
+   "publish_at_utc": "2026-12-06T17:00:00Z",
+   "descripcion": "En 1852 Lyon llenó sus ventanas de velas por la Virgen. Hoy son 4 noches y más de 2 millones de visitantes.\n\n🎬 La historia COMPLETA de las velitas (con fuentes): {URL_LARGO}\n\n#Shorts #Velitas #Colombia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cómo se celebra en tu país? 👇",
+   "tags": [
+    "Shorts",
+    "velitas",
+    "día de las velitas",
+    "7 de diciembre",
+    "colombia",
+    "Profesor Gato"
+   ]
+  },
+  {
+   "id": "S1",
+   "archivo": "shorts/short_S1.mp4",
+   "titulo": "¿Por qué prendemos VELITAS? 🕯️ #Shorts",
+   "publish_at_utc": "2026-12-07T15:00:00Z",
+   "descripcion": "Todo empezó en Roma, la noche del 7 de diciembre de 1854.\n\n🎬 La historia COMPLETA de las velitas (con fuentes): {URL_LARGO}\n\n#Shorts #Velitas #Colombia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cómo se celebra en tu país? 👇",
+   "tags": [
+    "Shorts",
+    "velitas",
+    "día de las velitas",
+    "7 de diciembre",
+    "colombia",
+    "Profesor Gato"
+   ]
+  },
+  {
+   "id": "S3",
+   "archivo": "shorts/short_S3.mp4",
+   "titulo": "¿QUIÉN CAUSA TANTA ALEGRÍA? 🇳🇮 #Shorts",
+   "publish_at_utc": "2026-12-07T23:00:00Z",
+   "descripcion": "La Gritería de Nicaragua: la misma noche, otro país, otra forma de celebrarla.\n\n🎬 La historia COMPLETA de las velitas (con fuentes): {URL_LARGO}\n\n#Shorts #Velitas #Colombia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cómo se celebra en tu país? 👇",
+   "tags": [
+    "Shorts",
+    "velitas",
+    "día de las velitas",
+    "7 de diciembre",
+    "colombia",
+    "Profesor Gato"
+   ]
+  },
+  {
+   "id": "S5",
+   "archivo": "shorts/short_S5.mp4",
+   "titulo": "El lado OSCURO de VELITAS 💥 #Shorts",
+   "publish_at_utc": "2026-12-08T23:00:00Z",
+   "descripcion": "Los quemados por pólvora se disparan en una sola noche. Los números del INS.\n\n🎬 La historia COMPLETA de las velitas (con fuentes): {URL_LARGO}\n\n#Shorts #Velitas #Colombia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cómo se celebra en tu país? 👇",
+   "tags": [
+    "Shorts",
+    "velitas",
+    "día de las velitas",
+    "7 de diciembre",
+    "colombia",
+    "Profesor Gato"
+   ]
+  }
+ ]
+}

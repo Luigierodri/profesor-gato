@@ -1,0 +1,1471 @@
+{
+ "titulo": "La noche de las velitas",
+ "segmentos": [
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Siete de diciembre, siete de la noche. En Colombia, millones de familias salen a la puerta de la casa, se agachan en el andén y prenden velitas. Una por una.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_08_velitas_barrio"
+   },
+   "fuentes": [
+    "V01"
+   ],
+   "sfx": null,
+   "era": "COLOMBIA · 7 DE DICIEMBRE",
+   "n": 1
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Hay faroles de papel, niños quemando cera con los dedos, abuelas rezando y vecinos que no se hablan en todo el año compartiendo fósforos.",
+   "visual": {
+    "t": "img",
+    "img": "v0_anden_familia",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "V01"
+   ],
+   "sfx": null,
+   "era": "COLOMBIA · 7 DE DICIEMBRE",
+   "n": 2
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "[curious] Perdón, ¿y por qué no prenden la luz y ya? ¿Se les fue la electricidad a todos al mismo tiempo?",
+   "visual": {
+    "t": "bastet",
+    "clip": "microphone"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "COLOMBIA · 7 DE DICIEMBRE",
+   "n": 3
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "No. Y la respuesta empieza muy lejos de Colombia: en Roma, en una noche de mil ochocientos cincuenta y cuatro en la que nadie quiso dormir.",
+   "visual": {
+    "t": "estudio",
+    "clip": "ojo"
+   },
+   "fuentes": [
+    "V03"
+   ],
+   "sfx": null,
+   "era": "COLOMBIA · 7 DE DICIEMBRE",
+   "n": 4
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "La noche de las velitas",
+   "visual": {
+    "t": "titulo"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "COLOMBIA · 7 DE DICIEMBRE",
+   "n": 5
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Hoy vamos a ver de dónde viene, por qué es con velas y no con bombillos, quién más en el mundo celebra esa misma noche, cuánta plata mueve… y su lado oscuro.",
+   "visual": {
+    "t": "estudio",
+    "clip": "navidad"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "COLOMBIA · 7 DE DICIEMBRE",
+   "n": 6
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Soy el Profesor Gato. Busca tu vela, que arrancamos.",
+   "visual": {
+    "t": "estudio",
+    "clip": "navidad"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "COLOMBIA · 7 DE DICIEMBRE",
+   "n": 7
+  },
+  {
+   "ronda": "C1 Roma",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo uno. La noche que Roma no durmió.",
+   "visual": {
+    "t": "cap",
+    "n": 1,
+    "nombre": "LA NOCHE QUE ROMA NO DURMIÓ"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "ROMA · DICIEMBRE DE 1854",
+   "n": 8
+  },
+  {
+   "ronda": "C1 Roma",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Roma, siete de diciembre de mil ochocientos cincuenta y cuatro. La ciudad está llena de obispos y de fieles que llegaron de todas partes, porque al día siguiente el papa va a anunciar algo grande.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_01_roma_1854"
+   },
+   "fuentes": [
+    "V02",
+    "V03"
+   ],
+   "sfx": null,
+   "era": "ROMA · DICIEMBRE DE 1854",
+   "n": 9
+  },
+  {
+   "ronda": "C1 Roma",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Ese anuncio es el dogma de la Inmaculada Concepción: la idea de que María, la madre de Jesús, fue concebida sin pecado original.",
+   "visual": {
+    "t": "img",
+    "img": "v1_inmaculada_pintura",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V02"
+   ],
+   "sfx": null,
+   "era": "ROMA · DICIEMBRE DE 1854",
+   "n": 10
+  },
+  {
+   "ronda": "C1 Roma",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "Ojo, que ese es el error de todo el mundo: la Inmaculada Concepción no es el embarazo de María. Es cuando a María la concibió su mamá.",
+   "visual": {
+    "t": "bastet",
+    "clip": "sprite",
+    "fondo": "set_bastet"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "ROMA · DICIEMBRE DE 1854",
+   "n": 11
+  },
+  {
+   "ronda": "C1 Roma",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Exacto. Mucha gente lo confunde. Y esa noche, la víspera, los fieles no se fueron a dormir. Según los relatos, sobre todo los españoles que estaban en Roma, prendieron velas, antorchas y faroles hasta el amanecer.",
+   "visual": {
+    "t": "img",
+    "img": "v1_roma_antorchas",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "V03"
+   ],
+   "sfx": null,
+   "era": "ROMA · DICIEMBRE DE 1854",
+   "n": 12
+  },
+  {
+   "ronda": "C1 Roma",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Al día siguiente, el ocho de diciembre, el papa Pío nono firmó la bula Ineffabilis Deus. Y lo que era una vigilia de una noche se volvió costumbre en varios países católicos.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_02_papa_bula"
+   },
+   "fuentes": [
+    "V02"
+   ],
+   "sfx": null,
+   "era": "ROMA · DICIEMBRE DE 1854",
+   "n": 13
+  },
+  {
+   "ronda": "C1 Roma",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Cómo llegó exactamente a Colombia, eso no está bien documentado. Lo que sí sabemos es que aquí prendió como en ninguna parte.",
+   "visual": {
+    "t": "estudio",
+    "clip": "pensativo"
+   },
+   "fuentes": [
+    "V01"
+   ],
+   "sfx": null,
+   "era": "ROMA · DICIEMBRE DE 1854",
+   "n": 14
+  },
+  {
+   "ronda": "C1 Roma",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Pero para entender por qué un papa tuvo que proclamar algo así, hay que retroceder seis siglos. Porque esto venía con pelea.",
+   "visual": {
+    "t": "estudio",
+    "clip": "enfasis"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "ROMA · DICIEMBRE DE 1854",
+   "n": 15
+  },
+  {
+   "ronda": "C2 Pelea",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo dos. Una pelea de seiscientos años.",
+   "visual": {
+    "t": "cap",
+    "n": 2,
+    "nombre": "UNA PELEA DE 600 AÑOS"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "EUROPA · 1300–1760",
+   "n": 16
+  },
+  {
+   "ronda": "C2 Pelea",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Hacia el año mil trescientos, un fraile franciscano escocés, Juan Duns Escoto, llegó de Oxford a la Universidad de París y defendió la idea de la Inmaculada con argumentos que convencieron a mucha gente.",
+   "visual": {
+    "t": "img",
+    "img": "v2_duns_escoto",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V04"
+   ],
+   "sfx": null,
+   "era": "EUROPA · 1300–1760",
+   "n": 17
+  },
+  {
+   "ronda": "C2 Pelea",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Del otro lado estaban los dominicos, que seguían a Santo Tomás de Aquino y no estaban de acuerdo. Y así, franciscanos contra dominicos, la discusión siguió durante siglos.",
+   "visual": {
+    "t": "img",
+    "img": "v2_frailes_debate",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "V04"
+   ],
+   "sfx": null,
+   "era": "EUROPA · 1300–1760",
+   "n": 18
+  },
+  {
+   "ronda": "C2 Pelea",
+   "quien": "bastet",
+   "pose": "asombrada",
+   "texto": "¿Siglos? ¿Y nadie se cansó?",
+   "visual": {
+    "t": "bastet",
+    "clip": "envivo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "EUROPA · 1300–1760",
+   "n": 19
+  },
+  {
+   "ronda": "C2 Pelea",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Nadie. Y el punto más caliente fue en Sevilla, en mil seiscientos trece. Un fraile dominico predicó un sermón dudando de la Inmaculada, y la ciudad lo tomó como un insulto a la Virgen.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_03_sevilla_1613"
+   },
+   "fuentes": [
+    "V05"
+   ],
+   "sfx": null,
+   "era": "EUROPA · 1300–1760",
+   "n": 20
+  },
+  {
+   "ronda": "C2 Pelea",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Hubo protestas, coplas en la calle y presión hasta llegar al rey. Felipe tercero creó una junta para empujar la causa en Roma. Y en mil seiscientos diecisiete, el papa Paulo quinto prohibió predicar en público en contra.",
+   "visual": {
+    "t": "img",
+    "img": "v2_sevilla_coplas",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V05"
+   ],
+   "sfx": null,
+   "era": "EUROPA · 1300–1760",
+   "n": 21
+  },
+  {
+   "ronda": "C2 Pelea",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Las universidades españolas incluso empezaron a hacer un juramento público para defenderla: Valencia en mil quinientos treinta, Sevilla y Granada en mil seiscientos diecisiete, Salamanca un año después.",
+   "visual": {
+    "t": "img",
+    "img": "v2_juramento_universidad",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V21"
+   ],
+   "sfx": null,
+   "era": "EUROPA · 1300–1760",
+   "n": 22
+  },
+  {
+   "ronda": "C2 Pelea",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Para España esto se volvió casi un asunto de Estado. En mil setecientos sesenta, a pedido del rey Carlos tercero, el papa declaró a la Inmaculada patrona de España.",
+   "visual": {
+    "t": "img",
+    "img": "v2_carlos_iii",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V06"
+   ],
+   "sfx": null,
+   "era": "EUROPA · 1300–1760",
+   "n": 23
+  },
+  {
+   "ronda": "C2 Pelea",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y todo lo que era importante para España llegaba en barco a sus colonias: misas, cofradías, iglesias con el nombre de la Concepción. Por eso esta devoción echó raíces tan profundas en América Latina.",
+   "visual": {
+    "t": "img",
+    "img": "v2_barco_colonia",
+    "mov": "pan_left"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "EUROPA · 1300–1760",
+   "n": 24
+  },
+  {
+   "ronda": "C2 Pelea",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Así que cuando Pío nono la proclamó en mil ochocientos cincuenta y cuatro, en buena parte del mundo hispano mucha gente lo vivió como el final de una discusión de seiscientos años. Con razón celebraron.",
+   "visual": {
+    "t": "estudio",
+    "clip": "asiente"
+   },
+   "fuentes": [
+    "V02",
+    "V04"
+   ],
+   "sfx": null,
+   "era": "EUROPA · 1300–1760",
+   "n": 25
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo tres. ¿Por qué una vela?",
+   "visual": {
+    "t": "cap",
+    "n": 3,
+    "nombre": "¿POR QUÉ UNA VELA?"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 26
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "Ahora sí explícame lo de las velas. En mil ochocientos cincuenta y cuatro, ¿no había otra cosa?",
+   "visual": {
+    "t": "bastet",
+    "clip": "sprite",
+    "fondo": "set_bastet"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 27
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Casi no. Durante siglos, la luz fue un lujo. Las velas baratas eran de sebo, que es grasa de res: echaban humo, olían feo y había que estar cortando la mecha.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_04_velas_sebo"
+   },
+   "fuentes": [
+    "V07"
+   ],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 28
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Las buenas eran de cera de abeja. Ardían limpias, pero eran caras. Por eso durante la Edad Media la Iglesia era uno de los grandes compradores de cera: la luz en un altar era casi un símbolo de riqueza.",
+   "visual": {
+    "t": "img",
+    "img": "v3_cera_altar",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V07"
+   ],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 29
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En mil ochocientos treinta, un químico alemán obtuvo la parafina, que sale del petróleo y del carbón. Y hacia mediados del siglo diecinueve, justo en la época de nuestra historia, las velas se volvieron mucho más baratas.",
+   "visual": {
+    "t": "img",
+    "img": "v3_vela_ventana",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V07"
+   ],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 30
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y hay un científico que se obsesionó con esto. Michael Faraday, uno de los padres de la electricidad, dio en Londres unas charlas de Navidad para niños sobre una sola cosa: una vela.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_13_faraday"
+   },
+   "fuentes": [
+    "V22"
+   ],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 31
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Les explicaba que lo que arde no es la cera sólida, sino el vapor de la cera que sube por la mecha. Y que la luz amarilla viene de partículas diminutas de carbón que se ponen al rojo vivo dentro de la llama.",
+   "visual": {
+    "t": "img",
+    "img": "v3_llama_ciencia",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V22"
+   ],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 32
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Esas charlas se publicaron en mil ochocientos sesenta y uno, y el libro no ha dejado de imprimirse desde entonces.",
+   "visual": {
+    "t": "img",
+    "img": "v3_faraday_libro",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "V22"
+   ],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 33
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "bastet",
+   "pose": "asombrada",
+   "texto": "O sea que cada velita del andén es un experimento de química. Mira tú.",
+   "visual": {
+    "t": "bastet",
+    "clip": "microphone"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 34
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Una vela pasó a ser algo que cualquier familia podía comprar. Y prender una en la puerta de tu casa se volvió la forma más sencilla de decir: aquí también estamos celebrando.",
+   "visual": {
+    "t": "img",
+    "img": "v3_vela_ventana",
+    "mov": "zoom_in"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 35
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "Ah, ya. Era el estado de WhatsApp de mil ochocientos cincuenta y cuatro.",
+   "visual": {
+    "t": "bastet",
+    "clip": "envivo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 36
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Exactamente eso. Y hay otro detalle que me encanta. En el video pasado vimos que casi todas las fiestas de diciembre nacen de celebrar la luz en la noche más larga del año.",
+   "visual": {
+    "t": "estudio",
+    "clip": "rie"
+   },
+   "fuentes": [
+    "V20"
+   ],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 37
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Pero Colombia está casi sobre la línea del ecuador. Aquí el día dura unas doce horas todo el año. Así que las velitas no nacen de ningún miedo a la oscuridad. Nacen de puro gusto por celebrar.",
+   "visual": {
+    "t": "estudio",
+    "clip": "navidad"
+   },
+   "fuentes": [
+    "V20"
+   ],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 38
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y en Colombia la luz tiene su propia historia. En la Santa Fe colonial, de noche las calles eran casi negras. Se veían hombres con lámparas de sebo, y después faroles colgados de cuerdas de esquina a esquina.",
+   "visual": {
+    "t": "img",
+    "img": "v3_bogota_colonial",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "V26"
+   ],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 39
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Para mil ochocientos sesenta y cinco, Bogotá ya cobraba un impuesto de alumbrado público. Y una empresa con nombre en inglés, la Bogotá Electric Light Company, se encargó de hacer la primera prueba de luz eléctrica en las calles.",
+   "visual": {
+    "t": "img",
+    "img": "v3_bogota_arco",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V26"
+   ],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 40
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "¿Sabes qué noche fue esa prueba? La noche del siete de diciembre de mil ochocientos ochenta y nueve. La noche de las velitas.",
+   "visual": {
+    "t": "estudio",
+    "clip": "sorprendido"
+   },
+   "fuentes": [
+    "V26"
+   ],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 41
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "bastet",
+   "pose": "asombrada",
+   "texto": "[shocked] ¡No te creo! ¿Prendieron el primer bombillo justo la noche de las velas?",
+   "visual": {
+    "t": "bastet",
+    "clip": "asustada"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 42
+  },
+  {
+   "ronda": "C3 Vela",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Así lo cuentan los estudios de historia de la ciudad. El servicio formal arrancó el primero de enero de mil ochocientos noventa, con unas cien lámparas de arco. Y ciento treinta y siete años después, aquí seguimos, prendiendo velitas.",
+   "visual": {
+    "t": "estudio",
+    "clip": "rie"
+   },
+   "fuentes": [
+    "V26"
+   ],
+   "sfx": null,
+   "era": "LA HISTORIA DE LA LUZ",
+   "n": 43
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo cuatro. La misma noche, en otros países.",
+   "visual": {
+    "t": "cap",
+    "n": 4,
+    "nombre": "LA MISMA NOCHE EN OTROS PAÍSES"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "AMÉRICA Y EUROPA",
+   "n": 44
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Empecemos por Roma, donde todo arrancó. Tres años después del dogma, en mil ochocientos cincuenta y siete, se inauguró junto a la Plaza de España una columna con la Virgen en la punta.",
+   "visual": {
+    "t": "img",
+    "img": "v4_columna_roma",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V23"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 45
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "La levantaron doscientos veinte bomberos. Y desde entonces, cada ocho de diciembre, los bomberos de Roma suben con una escalera gigante a ponerle una corona de flores. Y desde mil novecientos cincuenta y ocho, los papas van en persona a llevarle flores.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_14_bomberos_roma"
+   },
+   "fuentes": [
+    "V23"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 46
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En América, la noche del siete tiene varios primos. En Nicaragua está la Gritería. La noche del siete, la gente va de casa en casa donde hay altares a la Virgen, y desde la puerta grita una pregunta.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_05_griteria"
+   },
+   "fuentes": [
+    "V08"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 47
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "¿Quién causa tanta alegría? Y adentro responden: ¡La Concepción de María! A cambio, te dan dulces, frutas o algún regalito.",
+   "visual": {
+    "t": "img",
+    "img": "v4_griteria_altar",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V08"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 48
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "La tradición se atribuye a un obispo, Gordiano Carranza, en el barrio San Felipe de León, en mil ochocientos cincuenta y siete: tres años después del dogma. Aunque ya había altares con luces desde antes.",
+   "visual": {
+    "t": "img",
+    "img": "v4_leon_iglesia",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "V08"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 49
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "[laughs] O sea, Halloween pero gritándole a la Virgen. Me encanta.",
+   "visual": {
+    "t": "bastet",
+    "clip": "microphone"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 50
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En Guatemala la misma noche se hace todo lo contrario: a las seis de la tarde se quema al diablo. La gente saca basura, cosas viejas y figuras del diablo, y les prende fuego en la calle para limpiar el año.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_06_quema_diablo"
+   },
+   "fuentes": [
+    "V09"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 51
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Su origen exacto no está claro. Se habla de las luminarias de la época colonial, cuando se prendían fogatas para alumbrar las procesiones. Hoy es patrimonio cultural del país, aunque las autoridades piden no quemar plásticos.",
+   "visual": {
+    "t": "img",
+    "img": "v4_diablo_figura",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V09"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 52
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En Panamá, el ocho de diciembre es el Día de las Madres, y es feriado nacional desde mil novecientos treinta.",
+   "visual": {
+    "t": "img",
+    "img": "v4_panama_madres",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "V10"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 53
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En Paraguay, esos mismos días cerca de un millón de personas peregrinan hasta el santuario de la Virgen de Caacupé. Algunos caminan días enteros o pedalean cientos de kilómetros.",
+   "visual": {
+    "t": "img",
+    "img": "v4_caacupe",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V11"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 54
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y en Europa hay una hermana gemela de las velitas: la Fiesta de las Luces de Lyon, en Francia.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_07_lyon"
+   },
+   "fuentes": [
+    "V12"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 55
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En mil ochocientos cincuenta y dos iban a inaugurar una estatua dorada de la Virgen en la colina de Fourvière. La ceremonia se aplazó al ocho de diciembre, y esa noche los vecinos pusieron velas en todas las ventanas.",
+   "visual": {
+    "t": "img",
+    "img": "v4_lyon_ventanas",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V12"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 56
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Hoy es un festival enorme de luces, con más de dos millones de visitantes en cuatro noches. Y todavía hay quien pone sus velitas en la ventana, como hace más de ciento setenta años.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "numero",
+     "titulo": "Fiesta de las Luces de Lyon (2025)",
+     "unidad": "millones de visitantes",
+     "datos": [
+      [
+       "en 4 noches",
+       2.0
+      ]
+     ],
+     "fuente": "Ville de Lyon vía LyonMag"
+    }
+   },
+   "fuentes": [
+    "V12"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 57
+  },
+  {
+   "ronda": "C4 Otros",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "Y esta misma semana, el cuatro de diciembre, empieza Janucá, la fiesta judía de las luces. Diciembre está lleno de velas por todos lados.",
+   "visual": {
+    "t": "bastet",
+    "clip": "envivo"
+   },
+   "fuentes": [
+    "V19"
+   ],
+   "sfx": null,
+   "era": "AMÉRICA Y EUROPA",
+   "n": 58
+  },
+  {
+   "ronda": "C5 Colombia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo cinco. La noche de las velitas.",
+   "visual": {
+    "t": "cap",
+    "n": 5,
+    "nombre": "LA NOCHE DE LAS VELITAS"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "era": "COLOMBIA · HOY",
+   "n": 59
+  },
+  {
+   "ronda": "C5 Colombia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En Colombia, la noche del siete es para muchos el arranque oficial de la Navidad. Se sale a la puerta, se arma la fila de velitas en el andén, en las ventanas, en los balcones, y se queda uno afuera hablando hasta que se apagan.",
+   "visual": {
+    "t": "estudio",
+    "clip": "navidad"
+   },
+   "fuentes": [
+    "V01"
+   ],
+   "sfx": null,
+   "era": "COLOMBIA · HOY",
+   "n": 60
+  },
+  {
+   "ronda": "C5 Colombia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Hay quien le da un significado a cada color de vela: blanca para la paz, verde para la esperanza, roja para el amor. Eso no es oficial, es creencia popular. Pero se respeta.",
+   "visual": {
+    "t": "img",
+    "img": "v5_colores_velas",
+    "mov": "zoom_in"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "COLOMBIA · HOY",
+   "n": 61
+  },
+  {
+   "ronda": "C5 Colombia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y luego están los faroles. Y si hay un lugar donde los faroles son religión, es Quimbaya, en el Quindío.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_09_quimbaya"
+   },
+   "fuentes": [
+    "V13"
+   ],
+   "sfx": null,
+   "era": "COLOMBIA · HOY",
+   "n": 62
+  },
+  {
+   "ronda": "C5 Colombia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Desde mil novecientos ochenta y dos, cada barrio compite con faroles hechos a mano: más de doscientas ochenta cuadras iluminadas. Familias enteras pasan semanas armándolos con papel, varillas y mucha paciencia.",
+   "visual": {
+    "t": "img",
+    "img": "v5_quimbaya_taller",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "V13"
+   ],
+   "sfx": null,
+   "era": "COLOMBIA · HOY",
+   "n": 63
+  },
+  {
+   "ronda": "C5 Colombia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Hoy el festival es patrimonio cultural inmaterial del Quindío.",
+   "visual": {
+    "t": "img",
+    "img": "v5_quimbaya_calle",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V13"
+   ],
+   "sfx": null,
+   "era": "COLOMBIA · HOY",
+   "n": 64
+  },
+  {
+   "ronda": "C5 Colombia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En Villa de Leyva, en Boyacá, se celebra el Festival de Luces: un concurso donde pirotécnicos artesanales compiten llenando el cielo de la plaza mayor, una de las más grandes del país.",
+   "visual": {
+    "t": "img",
+    "img": "v5_villa_de_leyva",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "V24"
+   ],
+   "sfx": null,
+   "era": "COLOMBIA · HOY",
+   "n": 65
+  },
+  {
+   "ronda": "C5 Colombia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y en Medellín, la luz es a otra escala. Desde mil novecientos cincuenta y cinco, la empresa de servicios públicos de la ciudad monta los alumbrados navideños. El año pasado usaron ocho millones de bombillas LED y veinticinco mil figuras.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_10_alumbrados"
+   },
+   "fuentes": [
+    "V14"
+   ],
+   "sfx": null,
+   "era": "COLOMBIA · HOY",
+   "n": 66
+  },
+  {
+   "ronda": "C5 Colombia",
+   "quien": "bastet",
+   "pose": "asombrada",
+   "texto": "¿Ocho millones de bombillos? Con razón no necesitan velas.",
+   "visual": {
+    "t": "bastet",
+    "clip": "sprite",
+    "fondo": "set_bastet"
+   },
+   "fuentes": [
+    "V14"
+   ],
+   "sfx": null,
+   "era": "COLOMBIA · HOY",
+   "n": 67
+  },
+  {
+   "ronda": "C5 Colombia",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y aun así prenden velas. Esa es la gracia. El alumbrado lo pone la ciudad. La velita la pone uno, en su propia puerta.",
+   "visual": {
+    "t": "estudio",
+    "clip": "asiente"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "COLOMBIA · HOY",
+   "n": 68
+  },
+  {
+   "ronda": "C6 Plata",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo seis. Lo que mueve una velita.",
+   "visual": {
+    "t": "cap",
+    "n": 6,
+    "nombre": "LO QUE MUEVE UNA VELITA"
+   },
+   "fuentes": [],
+   "sfx": "coins",
+   "era": "LA ECONOMÍA · 2025",
+   "n": 69
+  },
+  {
+   "ronda": "C6 Plata",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En Colombia se venden unos cuatrocientos millones de velas al año. Y alrededor del sesenta por ciento, unos doscientos cuarenta millones, se vende en diciembre.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Velas vendidas en Colombia (millones)",
+     "unidad": "M",
+     "datos": [
+      [
+       "Todo el año",
+       400
+      ],
+      [
+       "Solo diciembre",
+       240
+      ]
+     ],
+     "fuente": "La República"
+    }
+   },
+   "fuentes": [
+    "V15"
+   ],
+   "sfx": "coins",
+   "era": "LA ECONOMÍA · 2025",
+   "n": 70
+  },
+  {
+   "ronda": "C6 Plata",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Para el siete de diciembre del año pasado se esperaba vender más de doscientos millones. Según los comerciantes de Bogotá, ese día las ventas de velas se multiplican por cinco frente a un día normal.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Ventas de velas: 7 de diciembre vs día normal",
+     "unidad": "×",
+     "datos": [
+      [
+       "Día normal",
+       1
+      ],
+      [
+       "7 de diciembre",
+       5
+      ]
+     ],
+     "fuente": "Fenalco Bogotá vía Portafolio"
+    }
+   },
+   "fuentes": [
+    "V15"
+   ],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 71
+  },
+  {
+   "ronda": "C6 Plata",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "Doscientos millones de velas. Alguien en una fábrica de parafina está celebrando más que la Virgen.",
+   "visual": {
+    "t": "bastet",
+    "clip": "envivo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 72
+  },
+  {
+   "ronda": "C6 Plata",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y no solo velas. Faroles, fósforos, encendedores, natilla, buñuelos. Los restaurantes calculan que el puente de Velitas les deja entre el cuatro y el seis por ciento de todo lo que venden en diciembre.",
+   "visual": {
+    "t": "img",
+    "img": "v6_natilla_bunuelos",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "V16"
+   ],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 73
+  },
+  {
+   "ronda": "C6 Plata",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y como el ocho es festivo, para mucha gente es el primer puente de la temporada: viajes, fincas, carretera llena.",
+   "visual": {
+    "t": "estudio",
+    "clip": "dinero"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA ECONOMÍA · 2025",
+   "n": 74
+  },
+  {
+   "ronda": "C7 Polvora",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Capítulo siete. La parte oscura.",
+   "visual": {
+    "t": "cap",
+    "n": 7,
+    "nombre": "LA PARTE OSCURA"
+   },
+   "fuentes": [],
+   "sfx": "bell_suave",
+   "era": "LA PARTE OSCURA",
+   "n": 75
+  },
+  {
+   "ronda": "C7 Polvora",
+   "quien": "gato",
+   "pose": null,
+   "texto": "La noche de las velitas también es una de las noches con más pólvora del año. Y aquí la historia deja de ser bonita.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_11_polvora"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA PARTE OSCURA",
+   "n": 76
+  },
+  {
+   "ronda": "C7 Polvora",
+   "quien": "gato",
+   "pose": null,
+   "texto": "En la temporada pasada, antes de velitas, el Instituto Nacional de Salud llevaba setenta y nueve quemados con pólvora en el país. Un día después, ya eran ciento setenta y dos. Más del doble en una sola fecha.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "barras",
+     "titulo": "Quemados con pólvora en Colombia (temporada 2025)",
+     "unidad": "",
+     "datos": [
+      [
+       "Antes de velitas (7 dic)",
+       79
+      ],
+      [
+       "Después de velitas (8 dic)",
+       172
+      ]
+     ],
+     "fuente": "INS vía Vanguardia y Caracol"
+    }
+   },
+   "fuentes": [
+    "V17"
+   ],
+   "sfx": null,
+   "era": "LA PARTE OSCURA",
+   "n": 77
+  },
+  {
+   "ronda": "C7 Polvora",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Para el veintiséis de diciembre iban más de novecientos lesionados, y doscientos ochenta y tres eran menores de edad. La temporada cerró con más de mil trescientos.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "numero",
+     "titulo": "Lesionados por pólvora, temporada 2025–2026",
+     "unidad": "personas",
+     "datos": [
+      [
+       "más de 280 eran menores de edad",
+       1313
+      ]
+     ],
+     "fuente": "INS vía El Espectador y Colombia.com"
+    }
+   },
+   "fuentes": [
+    "V17"
+   ],
+   "sfx": null,
+   "era": "LA PARTE OSCURA",
+   "n": 78
+  },
+  {
+   "ronda": "C7 Polvora",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Y eso que la ley colombiana, desde dos mil uno, prohíbe venderle pólvora a menores de edad y castiga a los adultos que dejan que los niños la manipulen.",
+   "visual": {
+    "t": "img",
+    "img": "v7_ley_polvora",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V25"
+   ],
+   "sfx": null,
+   "era": "LA PARTE OSCURA",
+   "n": 79
+  },
+  {
+   "ronda": "C7 Polvora",
+   "quien": "bastet",
+   "pose": "triste",
+   "texto": "Uf. Eso ya no da risa.",
+   "visual": {
+    "t": "bastet",
+    "clip": "sprite",
+    "fondo": "set_bastet"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA PARTE OSCURA",
+   "n": 80
+  },
+  {
+   "ronda": "C7 Polvora",
+   "quien": "gato",
+   "pose": null,
+   "texto": "No. Y hay una costumbre que muestra cómo una tradición puede tener un origen bastante feo: la alborada de Medellín, la pólvora a medianoche del primero de diciembre.",
+   "visual": {
+    "t": "img",
+    "img": "v7_alborada_cielo",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "V18"
+   ],
+   "sfx": null,
+   "era": "LA PARTE OSCURA",
+   "n": 81
+  },
+  {
+   "ronda": "C7 Polvora",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Esa no viene de la Virgen ni de ningún santo. Nació en dos mil tres, asociada a la desmovilización de un bloque paramilitar. La ciudad ha intentado prohibir la pólvora por decreto y aun así cada año vuelve a sonar.",
+   "visual": {
+    "t": "img",
+    "img": "v7_ciudad_noche",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "V18"
+   ],
+   "sfx": null,
+   "era": "LA PARTE OSCURA",
+   "n": 82
+  },
+  {
+   "ronda": "C7 Polvora",
+   "quien": "gato",
+   "pose": null,
+   "texto": "La velita, en cambio, es de lo más inofensivo que existe. Así que si la noche es de luz, que sea de luz. La pólvora, en manos de expertos y lejos de los niños.",
+   "visual": {
+    "t": "estudio",
+    "clip": "serio"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "LA PARTE OSCURA",
+   "n": 83
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Entonces, ¿qué celebramos cuando prendemos una velita en el andén?",
+   "visual": {
+    "t": "estudio",
+    "clip": "navidad"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 84
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Una pelea de seiscientos años entre frailes. Una noche en Roma en la que nadie durmió. Una vela que por fin se volvió barata. Y una costumbre que Colombia hizo suya mejor que nadie.",
+   "visual": {
+    "t": "img",
+    "img": "v8_collage",
+    "mov": "zoom_out"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 85
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Pero lo que de verdad pasa esa noche es más sencillo: es la única noche del año en que todo el barrio está afuera, al mismo tiempo, mirando la misma luz.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_12_final"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 86
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "bastet",
+   "pose": "triste",
+   "texto": "Bueno, ya me convenciste. Este año prendo una. O dos.",
+   "visual": {
+    "t": "bastet",
+    "clip": "envivo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 87
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": null,
+   "texto": "Cuéntame en los comentarios cómo celebras tú el siete de diciembre, de qué ciudad eres y de qué color es tu vela. Y si no has visto el video de la Navidad y el Sol Invicto, te lo dejo aquí. Felices velitas.",
+   "visual": {
+    "t": "endscreen"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 88
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "[laughs] Y cuidado con los dedos y la cera. Nos vemos.",
+   "visual": {
+    "t": "endscreen",
+    "cola": 14.0
+   },
+   "fuentes": [],
+   "sfx": null,
+   "era": "HOY",
+   "n": 89
+  }
+ ]
+}
