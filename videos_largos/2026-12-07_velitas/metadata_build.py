@@ -77,8 +77,8 @@ SH = [
 meta = {
     "proyecto": "La noche de las velitas (largo Velitas)", "fecha": "2026-12-07", "titulos_opciones": TITULOS,
     "largo": {
-        "archivo": "render/velitas_FINAL.mp4", "srt": "render/velitas.es.srt", "publish_at_utc": "2026-12-04T18:00:00Z", "miniatura": "miniaturas/miniatura_A.jpg",
-        "miniaturas_alternativas": ["miniaturas/miniatura_B.jpg", "miniaturas/miniatura_C.jpg"],
+        "archivo": "render/velitas_FINAL.mp4", "srt": "render/velitas.es.srt", "publish_at_utc": "2026-12-04T18:00:00Z", "miniatura": "miniaturas/miniatura_D.jpg",
+        "miniaturas_alternativas": ["miniaturas/miniatura_A.jpg", "miniaturas/miniatura_E.jpg", "miniaturas/miniatura_B.jpg", "miniaturas/miniatura_C.jpg"],
         "titulo": TITULOS[0], "descripcion": DESC, "tags": TAGS, "categoria": "27 (Educación)", "idioma": "es",
         "capitulos": tl["capitulos"], "duracion_seg": round(tl["total"], 1),
         "playlist": "Historias del mundo · Profesor Gato",
