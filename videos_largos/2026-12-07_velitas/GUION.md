@@ -1,14 +1,14 @@
 # GUION — La noche de las velitas (v2)
 
-Palabras: **2313** → ~14.0 min de voz.
+Palabras: **2300** → ~13.9 min de voz.
 
 
 ## HOOK · _COLOMBIA · 7 DE DICIEMBRE_
 
-[1] [GATO] Siete de diciembre, siete de la noche. En Colombia, millones de familias salen a la puerta de la casa, se agachan en el andén y prenden velitas. Una por una. [hero:hero_08_velitas_barrio] [V01]
-[2] [GATO] Hay faroles de papel, niños quemando cera con los dedos, abuelas rezando y vecinos que no se hablan en todo el año compartiendo fósforos. [img:v0_anden_familia] [V01]
-[3] [BASTET] [curious] Perdón, ¿y por qué no prenden la luz y ya? ¿Se les fue la electricidad a todos al mismo tiempo? [bastet:microphone] [—]
-[4] [GATO] No. Y la respuesta empieza muy lejos de Colombia: en Roma, en una noche de mil ochocientos cincuenta y cuatro en la que nadie quiso dormir. [estudio:ojo] [V03]
+[1] [GATO] Las velitas del siete de diciembre no las inventó Colombia. Nacieron de una pelea de seiscientos años en Europa… y terminaron en tu andén. [hero:hero_08_velitas_barrio] [V01, V03]
+[2] [GATO] Y hay algo todavía más raro: la noche del siete de diciembre de mil ochocientos ochenta y nueve, mientras el país prendía velas, Bogotá probó por primera vez la luz eléctrica. [img:v3_bogota_arco] [V26]
+[3] [BASTET] [shocked] ¿Cómo así? ¿O sea que las velitas no son de aquí? ¿Entonces de dónde salieron? [bastet:microphone] [—]
+[4] [GATO] De Roma. De una noche de mil ochocientos cincuenta y cuatro en la que nadie quiso dormir. [estudio:ojo] [V03]
 [5] [GATO] La noche de las velitas [titulo:] [—]
 [6] [GATO] Hoy vamos a ver de dónde viene, por qué es con velas y no con bombillos, quién más en el mundo celebra esa misma noche, cuánta plata mueve… y su lado oscuro. [estudio:navidad] [—]
 [7] [GATO] Soy el Profesor Gato. Busca tu vela, que arrancamos. [estudio:navidad] [—]

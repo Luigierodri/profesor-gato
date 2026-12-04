@@ -21,10 +21,10 @@ def seg(ronda, quien, pose, texto, visual, fuentes=(), sfx=None):
 
 # ── HOOK ──────────────────────────────────────────────────────────────────
 era("COLOMBIA · 7 DE DICIEMBRE")
-seg("HOOK", "gato", None, "Siete de diciembre, siete de la noche. En Colombia, millones de familias salen a la puerta de la casa, se agachan en el andén y prenden velitas. Una por una.", H("hero_08_velitas_barrio"), ["V01"])
-seg("HOOK", "gato", None, "Hay faroles de papel, niños quemando cera con los dedos, abuelas rezando y vecinos que no se hablan en todo el año compartiendo fósforos.", IMG("v0_anden_familia", "pan_right"), ["V01"])
-seg("HOOK", "bastet", "pregunta", "[curious] Perdón, ¿y por qué no prenden la luz y ya? ¿Se les fue la electricidad a todos al mismo tiempo?", BA("microphone"))
-seg("HOOK", "gato", None, "No. Y la respuesta empieza muy lejos de Colombia: en Roma, en una noche de mil ochocientos cincuenta y cuatro en la que nadie quiso dormir.", E("ojo"), ["V03"])
+seg("HOOK", "gato", None, "Las velitas del siete de diciembre no las inventó Colombia. Nacieron de una pelea de seiscientos años en Europa… y terminaron en tu andén.", H("hero_08_velitas_barrio"), ["V01", "V03"])
+seg("HOOK", "gato", None, "Y hay algo todavía más raro: la noche del siete de diciembre de mil ochocientos ochenta y nueve, mientras el país prendía velas, Bogotá probó por primera vez la luz eléctrica.", IMG("v3_bogota_arco", "zoom_in"), ["V26"])
+seg("HOOK", "bastet", "pregunta", "[shocked] ¿Cómo así? ¿O sea que las velitas no son de aquí? ¿Entonces de dónde salieron?", BA("microphone"))
+seg("HOOK", "gato", None, "De Roma. De una noche de mil ochocientos cincuenta y cuatro en la que nadie quiso dormir.", E("ojo"), ["V03"])
 seg("HOOK", "gato", None, "La noche de las velitas", {"t": "titulo"}, sfx="bell")
 seg("HOOK", "gato", None, "Hoy vamos a ver de dónde viene, por qué es con velas y no con bombillos, quién más en el mundo celebra esa misma noche, cuánta plata mueve… y su lado oscuro.", E("navidad"))
 seg("HOOK", "gato", None, "Soy el Profesor Gato. Busca tu vela, que arrancamos.", E("navidad"))
