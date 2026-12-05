@@ -1,0 +1,1350 @@
+{
+ "titulo": "La cumbia: la carrera de relevos",
+ "segmentos": [
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "La cumbia no es mexicana. Tampoco es argentina.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_01_salida"
+   },
+   "fuentes": [
+    "C01"
+   ],
+   "sfx": "punch",
+   "n": 1
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Y esa cumbia colombiana que se volvió un éxito en Francia gracias a un comercial de café… la escribió un peruano.",
+   "visual": {
+    "t": "img",
+    "img": "h_colegiala_francia",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C08"
+   ],
+   "sfx": null,
+   "n": 2
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "bastet",
+   "pose": "indignada",
+   "texto": "[shocked] ¿Cómo así? ¿Entonces de quién es la cumbia?",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 3
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "De todos. Pero alguien tuvo que arrancar la carrera. Y hoy vamos a ver quién la ganó.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 4
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Gran Premio de la Cumbia! ¡Pilotos, a sus puestos!",
+   "visual": {
+    "t": "titulo"
+   },
+   "fuentes": [],
+   "sfx": "motor",
+   "n": 5
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Esto es una carrera de relevos. La estafeta es la cumbia, y cada país que la recibe la hace correr a su manera.",
+   "visual": {
+    "t": "carrera",
+    "orden": [
+     "CO"
+    ],
+    "msg": "LA ESTAFETA: LA CUMBIA",
+    "foco": "CO"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 6
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "[excited] Y yo voy a estar en los pits, preguntando lo que nadie pregunta.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 7
+  },
+  {
+   "ronda": "HOOK",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Soy el Profesor Gato. Agárrense, que arrancamos.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 8
+  },
+  {
+   "ronda": "V1 Salida",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Vuelta uno! ¡La salida!",
+   "visual": {
+    "t": "round",
+    "n": 1,
+    "nombre": "LA SALIDA"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 9
+  },
+  {
+   "ronda": "V1 Salida",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Primera vuelta, y en la pista hay un solo corredor: el Caribe colombiano, a orillas del río Magdalena.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_02_rio_magdalena"
+   },
+   "fuentes": [
+    "C01"
+   ],
+   "sfx": null,
+   "n": 10
+  },
+  {
+   "ronda": "V1 Salida",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "La cumbia nace de una mezcla de tres mundos. Los indígenas ponen la gaita y la caña de millo, que son flautas.",
+   "visual": {
+    "t": "img",
+    "img": "v1_gaitas",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C01",
+    "C02"
+   ],
+   "sfx": null,
+   "n": 11
+  },
+  {
+   "ronda": "V1 Salida",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Los africanos que llegaron esclavizados ponen los tambores. Y los españoles ponen el vestido y las coplas.",
+   "visual": {
+    "t": "img",
+    "img": "v1_tambores",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "C01",
+    "C02"
+   ],
+   "sfx": null,
+   "n": 12
+  },
+  {
+   "ronda": "V1 Salida",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "¿Y en qué pueblo exacto nació? Porque en Barranquilla me dijeron que allá.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 13
+  },
+  {
+   "ronda": "V1 Salida",
+   "quien": "gato",
+   "pose": "piensa",
+   "texto": "Ahí empieza la pelea. Mompox, El Banco, Cartagena y otros pueblos del río dicen que son la cuna. No hay un solo ganador.",
+   "visual": {
+    "t": "img",
+    "img": "mapa_magdalena",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C01"
+   ],
+   "sfx": null,
+   "n": 14
+  },
+  {
+   "ronda": "V1 Salida",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Hasta la palabra es un misterio. Muchos la conectan con cumbé, un baile de origen africano. Pero no hay acuerdo.",
+   "visual": {
+    "t": "img",
+    "img": "v1_ronda_velas",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C01"
+   ],
+   "sfx": null,
+   "n": 15
+  },
+  {
+   "ronda": "V1 Salida",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "[laughs] O sea que la carrera arranca y ya hay discusión en la línea de salida.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 16
+  },
+  {
+   "ronda": "V1 Salida",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "Y un detalle que les va a gustar a los que vieron el video de las velitas. En la cumbia tradicional se baila en rueda, y la mujer lleva en la mano un manojo de velas encendidas.",
+   "visual": {
+    "t": "img",
+    "img": "v1_ronda_velas",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "C17"
+   ],
+   "sfx": null,
+   "n": 17
+  },
+  {
+   "ronda": "V1 Salida",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "El hombre la persigue, la corteja, y ella lo mantiene a raya con las velas. Es un juego de conquista que se baila en círculo.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_09_rueda_velas"
+   },
+   "fuentes": [
+    "C17"
+   ],
+   "sfx": null,
+   "n": 18
+  },
+  {
+   "ronda": "V1 Salida",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Colombia toma la salida sola!",
+   "visual": {
+    "t": "carrera",
+    "orden": [
+     "CO"
+    ],
+    "msg": "COLOMBIA, SOLA EN LA PISTA",
+    "foco": "CO"
+   },
+   "fuentes": [],
+   "sfx": "motor",
+   "n": 19
+  },
+  {
+   "ronda": "V2 Colombia",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Vuelta dos! ¡Del río al salón!",
+   "visual": {
+    "t": "round",
+    "n": 2,
+    "nombre": "DEL RÍO AL SALÓN"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 20
+  },
+  {
+   "ronda": "V2 Colombia",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Durante mucho tiempo, en las ciudades la cumbia se veía como música de pueblo. Hasta que llegó un clarinetista de la costa: Lucho Bermúdez.",
+   "visual": {
+    "t": "img",
+    "img": "v2_lucho_bigband",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C03"
+   ],
+   "sfx": null,
+   "n": 21
+  },
+  {
+   "ronda": "V2 Colombia",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "Lucho le puso trajes de gala. La tocó con orquesta grande, de saxofones y trompetas, y la metió en los salones elegantes de Bogotá.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_03_bigband"
+   },
+   "fuentes": [
+    "C03"
+   ],
+   "sfx": null,
+   "n": 22
+  },
+  {
+   "ronda": "V2 Colombia",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Y en Cartagena, en mil novecientos treinta y cuatro, nace Discos Fuentes, que después se muda a Medellín. Esa disquera graba cumbia por montones y la manda al extranjero.",
+   "visual": {
+    "t": "img",
+    "img": "v2_discos_fuentes",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "C03"
+   ],
+   "sfx": null,
+   "n": 23
+  },
+  {
+   "ronda": "V2 Colombia",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "¿Y la canción? Dame una canción que todo el mundo conozca.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 24
+  },
+  {
+   "ronda": "V2 Colombia",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "La pollera colorá. La música la compuso el clarinetista Juan Madera en Barrancabermeja, en mil novecientos sesenta. La letra es de Wilson Choperena.",
+   "visual": {
+    "t": "img",
+    "img": "v2_pollera_colora",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C04"
+   ],
+   "sfx": null,
+   "n": 25
+  },
+  {
+   "ronda": "V2 Colombia",
+   "quien": "gato",
+   "pose": "piensa",
+   "texto": "Y como toda buena cumbia, terminó en un pleito. Los dos reclamaron la canción, y en el año dos mil un tribunal dejó la música para uno y la letra para el otro.",
+   "visual": {
+    "t": "img",
+    "img": "v2_tribunal",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C04"
+   ],
+   "sfx": null,
+   "n": 26
+  },
+  {
+   "ronda": "V2 Colombia",
+   "quien": "bastet",
+   "pose": "asombrada",
+   "texto": "[laughs] ¿Cuarenta años peleando por una pollera?",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 27
+  },
+  {
+   "ronda": "V2 Colombia",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Y del río sale otra joya. José Barros, de El Banco, escribe La piragua, sobre una canoa que recorría el Magdalena. Hoy en su pueblo se hace cada año el Festival Nacional de la Cumbia.",
+   "visual": {
+    "t": "img",
+    "img": "v2_piragua",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "C18"
+   ],
+   "sfx": null,
+   "n": 28
+  },
+  {
+   "ronda": "V2 Colombia",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Y en mil novecientos sesenta, en Cartagena, nace también la Sonora Dinamita. Guarda ese nombre, porque esa orquesta termina viviendo en otro país.",
+   "visual": {
+    "t": "img",
+    "img": "v2_sonora_dinamita",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "C05"
+   ],
+   "sfx": null,
+   "n": 29
+  },
+  {
+   "ronda": "V2 Colombia",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Colombia acelera y saca ventaja!",
+   "visual": {
+    "t": "carrera",
+    "orden": [
+     "CO"
+    ],
+    "msg": "COLOMBIA SACA VENTAJA",
+    "foco": "CO"
+   },
+   "fuentes": [],
+   "sfx": "motor",
+   "n": 30
+  },
+  {
+   "ronda": "V3 Boda",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Vuelta tres! ¡Un corredor entra por la puerta de atrás!",
+   "visual": {
+    "t": "round",
+    "n": 3,
+    "nombre": "ENTRADA POR UNA BODA"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 31
+  },
+  {
+   "ronda": "V3 Boda",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "Año mil novecientos cincuenta y cinco. Ciudad de La Plata, Argentina. Un grupo de estudiantes de medicina extranjeros toca en una boda.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_04_boda_laplata"
+   },
+   "fuentes": [
+    "C06"
+   ],
+   "sfx": null,
+   "n": 32
+  },
+  {
+   "ronda": "V3 Boda",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Eran de Colombia, de Perú, de Chile y de Costa Rica. Y lo que tocaron esa noche fue cumbia.",
+   "visual": {
+    "t": "img",
+    "img": "v3_estudiantes",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C06"
+   ],
+   "sfx": null,
+   "n": 33
+  },
+  {
+   "ronda": "V3 Boda",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "De ahí sale Los Wawancó, que muchos señalan como la primera banda de cumbia de Argentina.",
+   "visual": {
+    "t": "img",
+    "img": "v3_wawanco",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "C06"
+   ],
+   "sfx": null,
+   "n": 34
+  },
+  {
+   "ronda": "V3 Boda",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "[laughs] O sea que Argentina no aprendió cumbia en la radio. Se la enseñaron unos médicos en una boda.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 35
+  },
+  {
+   "ronda": "V3 Boda",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Y los argentinos no lo olvidan: esa fecha de la boda hasta la proponen como Día Nacional de la Cumbia.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [
+    "C06"
+   ],
+   "sfx": null,
+   "n": 36
+  },
+  {
+   "ronda": "V3 Boda",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Argentina entra a la pista!",
+   "visual": {
+    "t": "carrera",
+    "orden": [
+     "CO",
+     "AR"
+    ],
+    "msg": "¡ENTRA ARGENTINA!",
+    "foco": "AR"
+   },
+   "fuentes": [],
+   "sfx": "motor",
+   "n": 37
+  },
+  {
+   "ronda": "V4 Peru",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Vuelta cuatro! ¡Cambio de motor!",
+   "visual": {
+    "t": "round",
+    "n": 4,
+    "nombre": "CAMBIO DE MOTOR"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 38
+  },
+  {
+   "ronda": "V4 Peru",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "A finales de los años sesenta, Perú hace algo que nadie había hecho. Le quita el acordeón y le pone guitarra eléctrica.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_05_chicha_selva"
+   },
+   "fuentes": [
+    "C07"
+   ],
+   "sfx": null,
+   "n": 39
+  },
+  {
+   "ronda": "V4 Peru",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Desde la selva salen Juaneco y su Combo, en Pucallpa, y Los Mirlos, en Moyobamba. En Lima arrancan Los Destellos.",
+   "visual": {
+    "t": "img",
+    "img": "v4_selva_banda",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "C07"
+   ],
+   "sfx": null,
+   "n": 40
+  },
+  {
+   "ronda": "V4 Peru",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "Le meten pedales, distorsión y efectos de rock psicodélico. Así nace la cumbia amazónica, y después la chicha.",
+   "visual": {
+    "t": "img",
+    "img": "v4_pedales",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C07"
+   ],
+   "sfx": null,
+   "n": 41
+  },
+  {
+   "ronda": "V4 Peru",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Y en los ochenta llega la gran ola. Miles de personas de los Andes se mudan a Lima, y su música se mezcla con la cumbia. Así se arma la chicha.",
+   "visual": {
+    "t": "img",
+    "img": "v4_lima_migrantes",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "C19"
+   ],
+   "sfx": null,
+   "n": 42
+  },
+  {
+   "ronda": "V4 Peru",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Los Shapis, de Huancayo, agarran un huayno tradicional y lo vuelven cumbia: El aguajal. Llegaron a llenar un estadio en Lima.",
+   "visual": {
+    "t": "img",
+    "img": "v4_shapis_estadio",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C19"
+   ],
+   "sfx": null,
+   "n": 43
+  },
+  {
+   "ronda": "V4 Peru",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "Espera, espera. ¿Y lo del peruano que escribió la cumbia colombiana de Francia?",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 44
+  },
+  {
+   "ronda": "V4 Peru",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Ahí va. En mil novecientos setenta y cinco, Walter León, de la banda peruana Los Ilusionistas, compone La Colegiala.",
+   "visual": {
+    "t": "img",
+    "img": "v4_colegiala",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C08"
+   ],
+   "sfx": null,
+   "n": 45
+  },
+  {
+   "ronda": "V4 Peru",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Años después la graba un cantante colombiano, Rodolfo Aicardi, con su Típica. Una marca de café la usa en un comercial en la televisión de Francia…",
+   "visual": {
+    "t": "img",
+    "img": "h_colegiala_francia",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "C08"
+   ],
+   "sfx": null,
+   "n": 46
+  },
+  {
+   "ronda": "V4 Peru",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "Y la canción sale como disco en Francia. Medio mundo se aprendió esa cumbia pensando que era colombiana.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [
+    "C08"
+   ],
+   "sfx": null,
+   "n": 47
+  },
+  {
+   "ronda": "V4 Peru",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "[laughs] Una canción peruana, con voz colombiana, vendida con café en Francia. Esto ya es un relevo de verdad.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 48
+  },
+  {
+   "ronda": "V4 Peru",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Perú adelanta a Argentina!",
+   "visual": {
+    "t": "carrera",
+    "orden": [
+     "CO",
+     "PE",
+     "AR"
+    ],
+    "msg": "¡ADELANTAMIENTO DE PERÚ!",
+    "foco": "PE"
+   },
+   "fuentes": [],
+   "sfx": "motor",
+   "n": 49
+  },
+  {
+   "ronda": "V5 Chile",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Vuelta cinco! ¡Fiesta en la tribuna!",
+   "visual": {
+    "t": "round",
+    "n": 5,
+    "nombre": "FIESTA EN LA TRIBUNA"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 50
+  },
+  {
+   "ronda": "V5 Chile",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Chile se mete por otra puerta. A principios de los sesenta llega una cantante colombiana, Amparito Jiménez, cantando La pollera colorá.",
+   "visual": {
+    "t": "img",
+    "img": "v5_amparito",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C09"
+   ],
+   "sfx": null,
+   "n": 51
+  },
+  {
+   "ronda": "V5 Chile",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Pega tan fuerte que las orquestas chilenas empiezan a meter cumbia en su repertorio.",
+   "visual": {
+    "t": "img",
+    "img": "v5_orquesta_chile",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "C09"
+   ],
+   "sfx": null,
+   "n": 52
+  },
+  {
+   "ronda": "V5 Chile",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "En Santiago, el trompetista Marty Palacios arma la Sonora Palacios. Con la voz de Tommy Rey, inventan su propio sonido: la cumbia chilena.",
+   "visual": {
+    "t": "img",
+    "img": "v5_sonora_palacios",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C09"
+   ],
+   "sfx": null,
+   "n": 53
+  },
+  {
+   "ronda": "V5 Chile",
+   "quien": "bastet",
+   "pose": "envivo",
+   "texto": "[excited] Te reporto desde los pits: en Chile no hay matrimonio ni Año Nuevo que termine sin una cumbia de esas.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [
+    "C09"
+   ],
+   "sfx": null,
+   "n": 54
+  },
+  {
+   "ronda": "V5 Chile",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Chile entra con fiesta!",
+   "visual": {
+    "t": "carrera",
+    "orden": [
+     "CO",
+     "PE",
+     "AR",
+     "CL"
+    ],
+    "msg": "¡ENTRA CHILE!",
+    "foco": "CL"
+   },
+   "fuentes": [],
+   "sfx": "motor",
+   "n": 55
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Vuelta seis! ¡Llega el corredor más rápido!",
+   "visual": {
+    "t": "round",
+    "n": 6,
+    "nombre": "LLEGA MÉXICO"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 56
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "En los barrios de Ciudad de México pasa algo único. Como contratar una orquesta era caro, aparecen los sonideros.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_06_sonidero"
+   },
+   "fuentes": [
+    "C10"
+   ],
+   "sfx": null,
+   "n": 57
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Gente con discos y bocinas gigantes que arma el baile en la calle. Y lo que más ponen es cumbia colombiana.",
+   "visual": {
+    "t": "img",
+    "img": "v6_sonidero_calle",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "C10"
+   ],
+   "sfx": null,
+   "n": 58
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "En mil novecientos sesenta y ocho, en Tepito, arranca uno de los más famosos: Sonido La Changa. Hoy la cultura sonidera es patrimonio de la Ciudad de México.",
+   "visual": {
+    "t": "img",
+    "img": "v6_tepito",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C10"
+   ],
+   "sfx": null,
+   "n": 59
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "¿Y te acuerdas de la Sonora Dinamita, la de Cartagena? A finales de los setenta se va a México, y allá se queda a vivir.",
+   "visual": {
+    "t": "img",
+    "img": "v2_sonora_dinamita",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C05"
+   ],
+   "sfx": null,
+   "n": 60
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "bastet",
+   "pose": "asombrada",
+   "texto": "[shocked] ¡Le robaron un corredor a Colombia en plena carrera!",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 61
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Después llegan los hermanos Mejía Avante, de Iztapalapa: Los Ángeles Azules.",
+   "visual": {
+    "t": "img",
+    "img": "v6_iztapalapa",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C11"
+   ],
+   "sfx": null,
+   "n": 62
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "Su video de Nunca es suficiente, con Natalia Lafourcade, pasó los dos mil millones de vistas en YouTube. Fueron el primer artista mexicano en lograrlo.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "numero",
+     "titulo": "Nunca es suficiente · vistas en YouTube",
+     "unidad": "millones de vistas",
+     "datos": [
+      [
+       "Los Ángeles Azules (2018)",
+       2000
+      ]
+     ],
+     "fuente": "UnoTV · Socialcounts"
+    }
+   },
+   "fuentes": [
+    "C11"
+   ],
+   "sfx": null,
+   "n": 63
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "En Monterrey, Celso Piña agarra el acordeón y mezcla la cumbia con rap y reggae. Cumbia sobre el río, en el dos mil uno.",
+   "visual": {
+    "t": "img",
+    "img": "v6_monterrey_acordeon",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "C12"
+   ],
+   "sfx": null,
+   "n": 64
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Y en el dos mil veintidós, Grupo Frontera agarra No se va, una canción de la banda colombiana Morat, y la vuelve cumbia norteña.",
+   "visual": {
+    "t": "img",
+    "img": "v6_frontera",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C13"
+   ],
+   "sfx": null,
+   "n": 65
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "Se vuelve viral y entra al Hot cien de Billboard, en Estados Unidos.",
+   "visual": {
+    "t": "grafica",
+    "spec": {
+     "forma": "numero",
+     "titulo": "No se va · Billboard Hot 100",
+     "unidad": "mejor puesto",
+     "datos": [
+      [
+       "Grupo Frontera",
+       57
+      ]
+     ],
+     "fuente": "Billboard · Wikipedia"
+    }
+   },
+   "fuentes": [
+    "C13"
+   ],
+   "sfx": null,
+   "n": 66
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "Espera. Una canción colombiana, que México vuelve cumbia, y que triunfa en Estados Unidos. La estafeta va y vuelve.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 67
+  },
+  {
+   "ronda": "V6 Mexico",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡México pasa a todos y toma la punta!",
+   "visual": {
+    "t": "carrera",
+    "orden": [
+     "MX",
+     "CO",
+     "PE",
+     "AR",
+     "CL"
+    ],
+    "msg": "¡MÉXICO TOMA LA PUNTA!",
+    "foco": "MX"
+   },
+   "fuentes": [],
+   "sfx": "motor",
+   "n": 68
+  },
+  {
+   "ronda": "V7 Argentina",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Vuelta siete! ¡La última vuelta!",
+   "visual": {
+    "t": "round",
+    "n": 7,
+    "nombre": "LA ÚLTIMA VUELTA"
+   },
+   "fuentes": [],
+   "sfx": "bell",
+   "n": 69
+  },
+  {
+   "ronda": "V7 Argentina",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Argentina no se queda atrás. En los noventa aparece una maestra de jardín de niños que deja todo para cantar cumbia: Gilda.",
+   "visual": {
+    "t": "img",
+    "img": "v7_gilda_escenario",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C14"
+   ],
+   "sfx": null,
+   "n": 70
+  },
+  {
+   "ronda": "V7 Argentina",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Su canción No me arrepiento de este amor se vuelve himno. Y cuando muere en un accidente en la carretera, en mil novecientos noventa y seis, pasa algo que no pasa con casi ningún cantante.",
+   "visual": {
+    "t": "img",
+    "img": "v7_ruta",
+    "mov": "pan_right"
+   },
+   "fuentes": [
+    "C14"
+   ],
+   "sfx": null,
+   "n": 71
+  },
+  {
+   "ronda": "V7 Argentina",
+   "quien": "gato",
+   "pose": "revela",
+   "texto": "La gente le hace un santuario en el lugar del accidente. Le llevan flores, rosarios y le piden milagros. Para muchos es una santa popular.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_07_santuario"
+   },
+   "fuentes": [
+    "C14"
+   ],
+   "sfx": null,
+   "n": 72
+  },
+  {
+   "ronda": "V7 Argentina",
+   "quien": "bastet",
+   "pose": "asombrada",
+   "texto": "Una santa de la cumbia. Eso no lo tiene nadie más en la carrera.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 73
+  },
+  {
+   "ronda": "V7 Argentina",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Y a finales de los noventa, en los barrios pobres que allá llaman villas, nace la cumbia villera. Con la crisis del dos mil uno explota en todo el país.",
+   "visual": {
+    "t": "img",
+    "img": "v7_villa",
+    "mov": "zoom_in"
+   },
+   "fuentes": [
+    "C15"
+   ],
+   "sfx": null,
+   "n": 74
+  },
+  {
+   "ronda": "V7 Argentina",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Su cara más conocida es Pablo Lescano, de Damas Gratis. Letras crudas, teclado y la vida del barrio sin filtro.",
+   "visual": {
+    "t": "img",
+    "img": "v7_teclado",
+    "mov": "pan_left"
+   },
+   "fuentes": [
+    "C15"
+   ],
+   "sfx": null,
+   "n": 75
+  },
+  {
+   "ronda": "V7 Argentina",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Argentina recupera terreno en la recta final!",
+   "visual": {
+    "t": "carrera",
+    "orden": [
+     "MX",
+     "AR",
+     "CO",
+     "PE",
+     "CL"
+    ],
+    "msg": "¡ARGENTINA REMONTA!",
+    "foco": "AR"
+   },
+   "fuentes": [],
+   "sfx": "motor",
+   "n": 76
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "locutor",
+   "pose": null,
+   "texto": "¡Bandera a cuadros! ¡Foto-finish!",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_08_fotofinish"
+   },
+   "fuentes": [],
+   "sfx": "ko",
+   "n": 77
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "bastet",
+   "pose": "pregunta",
+   "texto": "Bueno, profe. Sin rodeos. ¿Quién ganó?",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 78
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Depende del trofeo. El trofeo al origen es para Colombia. Sin el río Magdalena no hay carrera.",
+   "visual": {
+    "t": "podio",
+    "premio": "AL ORIGEN",
+    "pais": "CO"
+   },
+   "fuentes": [
+    "C01"
+   ],
+   "sfx": "coins",
+   "n": 79
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "El trofeo a las vistas es para México: dos mil millones en un solo video.",
+   "visual": {
+    "t": "podio",
+    "premio": "A LAS VISTAS",
+    "pais": "MX"
+   },
+   "fuentes": [
+    "C11"
+   ],
+   "sfx": "coins",
+   "n": 80
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "El de la reinvención es para Perú, que le puso guitarra eléctrica y escribió La Colegiala.",
+   "visual": {
+    "t": "podio",
+    "premio": "A LA REINVENCIÓN",
+    "pais": "PE"
+   },
+   "fuentes": [
+    "C07",
+    "C08"
+   ],
+   "sfx": "coins",
+   "n": 81
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "El del corazón es para Argentina, que tiene hasta una santa de la cumbia.",
+   "visual": {
+    "t": "podio",
+    "premio": "AL CORAZÓN",
+    "pais": "AR"
+   },
+   "fuentes": [
+    "C14"
+   ],
+   "sfx": "coins",
+   "n": 82
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "bastet",
+   "pose": "senala",
+   "texto": "¿Y Chile qué? No lo dejes por fuera.",
+   "visual": {
+    "t": "duelo"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 83
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Chile se lleva el trofeo a la fiesta. Ninguna boda chilena termina sin cumbia.",
+   "visual": {
+    "t": "podio",
+    "premio": "A LA FIESTA",
+    "pais": "CL"
+   },
+   "fuentes": [
+    "C09"
+   ],
+   "sfx": "coins",
+   "n": 84
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": "explica",
+   "texto": "Y Colombia, en el dos mil veintidós, anunció que la cumbia tradicional del Caribe es Patrimonio Cultural de la Nación. La cuna la reconoció oficialmente.",
+   "visual": {
+    "t": "img",
+    "img": "v1_ronda_velas",
+    "mov": "zoom_out"
+   },
+   "fuentes": [
+    "C16"
+   ],
+   "sfx": null,
+   "n": 85
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": "cierre",
+   "texto": "Pero en una carrera de relevos nadie gana solo. Si Colombia se hubiera quedado con la estafeta, la cumbia seguiría en la orilla del río. Gana porque la soltó.",
+   "visual": {
+    "t": "hero",
+    "clip": "hero_02_rio_magdalena"
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 86
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "bastet",
+   "pose": "eureka",
+   "texto": "Ahora te toca a ti. Cuéntanos desde qué país nos ves, y cuál es LA cumbia de tu país.",
+   "visual": {
+    "t": "endscreen",
+    "cola": 14
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 87
+  },
+  {
+   "ronda": "FINAL",
+   "quien": "gato",
+   "pose": "senala",
+   "texto": "Y si te gustó la carrera, suscríbete. Que la próxima pelea ya está calentando motores.",
+   "visual": {
+    "t": "endscreen",
+    "cola": 0
+   },
+   "fuentes": [],
+   "sfx": null,
+   "n": 88
+  }
+ ]
+}

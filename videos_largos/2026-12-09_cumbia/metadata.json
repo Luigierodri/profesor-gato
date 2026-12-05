@@ -1,0 +1,170 @@
+{
+ "proyecto": "La cumbia: la carrera de relevos",
+ "fecha": "2026-12-09",
+ "titulos_opciones": [
+  "La CUMBIA no es MEXICANA (ni ARGENTINA)… ¿quién ganó la carrera?",
+  "¿De QUIÉN es la CUMBIA? La carrera que COLOMBIA empezó y TODOS quieren ganar",
+  "La cumbia COLOMBIANA más famosa de Europa… la escribió un PERUANO",
+  "COLOMBIA vs MÉXICO vs ARGENTINA vs PERÚ: ¿de quién es la CUMBIA?"
+ ],
+ "largo": {
+  "archivo": "render/cumbia_FINAL.mp4",
+  "srt": "render/cumbia.es.srt",
+  "publish_at_utc": "2026-12-10T00:00:00Z",
+  "miniatura": "miniaturas/miniatura_A.jpg",
+  "miniaturas_alternativas": [
+   "miniaturas/miniatura_B.jpg",
+   "miniaturas/miniatura_C.jpg"
+  ],
+  "titulo": "La CUMBIA no es MEXICANA (ni ARGENTINA)… ¿quién ganó la carrera?",
+  "descripcion": "La cumbia no es mexicana. Tampoco es argentina. Y \"La Colegiala\", la cumbia \"colombiana\" que pegó en Francia con un comercial de café… la escribió un peruano. 🏁🎶\nEl Profesor Gato narra la carrera de relevos de la cumbia y Bastet reporta desde los pits: nace en el río Magdalena, Lucho Bermúdez la mete a los salones, Argentina la aprende en una boda de 1955, Perú le pone guitarra eléctrica, Chile arma su sonora, México la vuelve récord en YouTube y Argentina la convierte en santa. ¿Quién ganó?\n\nCapítulos:\n0:00 La largada\n0:41 Vuelta 1: La salida (Colombia)\n1:51 Vuelta 2: Del río al salón\n3:20 Vuelta 3: Argentina entra por una boda\n4:00 Vuelta 4: Perú le cambia el motor\n5:21 Vuelta 5: Chile y la fiesta\n5:59 Vuelta 6: México toma la punta\n7:25 Vuelta 7: Argentina y el corazón\n8:23 Foto-finish: ¿quién ganó?\n\nLo que vas a aprender:\n• De dónde viene la cumbia de verdad (indígena + africana + española)\n• Por qué en la cumbia tradicional la mujer baila con velas en la mano\n• Cómo llegó a Argentina, Perú, Chile y México\n• La historia real de La Colegiala, La pollera colorá y No se va\n• Los sonideros, Los Ángeles Azules, Gilda y la cumbia villera\n\nFuentes principales:\n• Wikipedia — Cumbia (Colombia): https://en.wikipedia.org/wiki/Cumbia_(Colombia)\n• El Heraldo — la cumbia, patrimonio de la Nación: https://www.elheraldo.co/cultura/la-cumbia-es-declarada-patrimonio-cultural-de-la-nacion-947227\n• La República — declaratoria de patrimonio: https://www.larepublica.co/ocio/declaran-a-la-cumbia-del-caribe-colombiano-como-patrimonio-cultural-de-la-nacion-3470967\n• Canal Trece — La pollera colorá: https://canaltrece.com.co/noticias/la-historia-de-la-pollera-colora-el-himno-no-oficial-del-sabor-colombiano/\n• Radio Nacional — La Sonora Dinamita: https://www.radionacional.co/cultura/quince-anos-sin-lucho-argain\n• El Litoral — Los Wawancó y el Día de la Cumbia: https://www.ellitoral.com/politica/impulsan-establecer-dia-nacional-cumbia-65-anos-primer-show-wawanco_0_SVi8CSrpGI.amp.html\n• El Peruano — hitos de la cumbia peruana: https://elperuano.pe/noticia/130879-hitos-y-paradojas-de-la-historia-de-la-cumbia-peruana\n• Wikipedia — La Colegiala: https://en.wikipedia.org/wiki/La_Colegiala\n• La Tercera — cumbia a la chilena: https://www.latercera.com/noticia/cumbia-a-la-chilena/\n• Chilango — historia de los sonideros: https://www.chilango.com/que-hacer/musica/historia-de-los-sonideros-cultura-cdmx/\n• UnoTV — Los Ángeles Azules, 2.000 millones: https://www.unotv.com/entretenimiento/angeles-azules-rompen-record-de-vistas-con-el-video-nunca-es-suficiente-en-youtube/\n• Billboard — Grupo Frontera: https://www.billboard.com/espanol/musica/en-ascenso-grupo-frontera-1235190889\n• La Capital — Santa Gilda: https://www.lacapital.com.ar/zoom/santa-gilda-la-historia-la-cantante-popular-la-que-hoy-le-adjudican-milagros-n10029848.html\n• Wikipedia — Cumbia villera: https://en.wikipedia.org/wiki/Cumbia_villera\n\nLa música de este video es original (no usamos grabaciones de los artistas mencionados).\n\n¿Desde qué país nos ves y cuál es LA cumbia de tu país? Te leo 👇\n\n#Cumbia #Colombia #Mexico #Argentina #Peru #ProfesorGato",
+  "tags": [
+   "cumbia",
+   "historia de la cumbia",
+   "origen de la cumbia",
+   "de dónde es la cumbia",
+   "cumbia colombiana",
+   "cumbia mexicana",
+   "cumbia argentina",
+   "cumbia peruana",
+   "cumbia chilena",
+   "chicha",
+   "cumbia villera",
+   "la colegiala",
+   "la pollera colorá",
+   "los ángeles azules",
+   "sonideros",
+   "gilda",
+   "sonora dinamita",
+   "lucho bermúdez",
+   "Profesor Gato",
+   "música latina",
+   "historia de la música latina"
+  ],
+  "categoria": "27 (Educación)",
+  "idioma": "es",
+  "capitulos": [
+   {
+    "t": 0,
+    "titulo": "La largada",
+    "ts": "0:00"
+   },
+   {
+    "t": 41.77,
+    "titulo": "Vuelta 1: La salida (Colombia)",
+    "ts": "0:41"
+   },
+   {
+    "t": 111.96,
+    "titulo": "Vuelta 2: Del río al salón",
+    "ts": "1:51"
+   },
+   {
+    "t": 200.19,
+    "titulo": "Vuelta 3: Argentina entra por una boda",
+    "ts": "3:20"
+   },
+   {
+    "t": 240.74,
+    "titulo": "Vuelta 4: Perú le cambia el motor",
+    "ts": "4:00"
+   },
+   {
+    "t": 321.55,
+    "titulo": "Vuelta 5: Chile y la fiesta",
+    "ts": "5:21"
+   },
+   {
+    "t": 359.59,
+    "titulo": "Vuelta 6: México toma la punta",
+    "ts": "5:59"
+   },
+   {
+    "t": 445.16,
+    "titulo": "Vuelta 7: Argentina y el corazón",
+    "ts": "7:25"
+   },
+   {
+    "t": 503.34,
+    "titulo": "Foto-finish: ¿quién ganó?",
+    "ts": "8:23"
+   }
+  ],
+  "duracion_seg": 585.6,
+  "playlist": "Historias del mundo · Profesor Gato",
+  "playlist_desc": "Viajes por la historia con datos: de dónde vienen las fiestas, las costumbres y lo que hoy damos por normal.",
+  "comentario_fijado": "🏁 ¿Desde qué país nos ves y cuál es LA cumbia de tu país? Tienen que defender a su corredor 👇\n\nDato extra: en la cumbia tradicional del Caribe colombiano la mujer baila con un manojo de velas encendidas en la mano. Fuente: Wikipedia · El Heraldo."
+ },
+ "shorts": [
+  {
+   "id": "S1",
+   "archivo": "shorts/short_S1.mp4",
+   "titulo": "La CUMBIA no es MEXICANA 🏁 #Shorts",
+   "publish_at_utc": "2026-12-10T23:00:00Z",
+   "descripcion": "Y la cumbia 'colombiana' que pegó en Francia… la escribió un peruano.\n\n🎬 La carrera COMPLETA de la cumbia (con fuentes): {URL_LARGO}\n\n#Shorts #Cumbia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cuál es LA cumbia de tu país? 👇",
+   "tags": [
+    "Shorts",
+    "cumbia",
+    "historia de la cumbia",
+    "Profesor Gato"
+   ]
+  },
+  {
+   "id": "S2",
+   "archivo": "shorts/short_S2.mp4",
+   "titulo": "ARGENTINA aprendió CUMBIA en una BODA 💍 #Shorts",
+   "publish_at_utc": "2026-12-11T23:00:00Z",
+   "descripcion": "La Plata, 1955: unos estudiantes de medicina extranjeros tocan cumbia en una boda.\n\n🎬 La carrera COMPLETA de la cumbia (con fuentes): {URL_LARGO}\n\n#Shorts #Cumbia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cuál es LA cumbia de tu país? 👇",
+   "tags": [
+    "Shorts",
+    "cumbia",
+    "historia de la cumbia",
+    "Profesor Gato"
+   ]
+  },
+  {
+   "id": "S3",
+   "archivo": "shorts/short_S3.mp4",
+   "titulo": "¿Cómo llegó la CUMBIA a MÉXICO? 🔊 #Shorts",
+   "publish_at_utc": "2026-12-12T17:00:00Z",
+   "descripcion": "Los sonideros, Tepito y una orquesta de Cartagena que se quedó a vivir en México.\n\n🎬 La carrera COMPLETA de la cumbia (con fuentes): {URL_LARGO}\n\n#Shorts #Cumbia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cuál es LA cumbia de tu país? 👇",
+   "tags": [
+    "Shorts",
+    "cumbia",
+    "historia de la cumbia",
+    "Profesor Gato"
+   ]
+  },
+  {
+   "id": "S4",
+   "archivo": "shorts/short_S4.mp4",
+   "titulo": "La SANTA de la CUMBIA 🕯️ #Shorts",
+   "publish_at_utc": "2026-12-13T17:00:00Z",
+   "descripcion": "Gilda: de maestra jardinera a santa popular.\n\n🎬 La carrera COMPLETA de la cumbia (con fuentes): {URL_LARGO}\n\n#Shorts #Cumbia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cuál es LA cumbia de tu país? 👇",
+   "tags": [
+    "Shorts",
+    "cumbia",
+    "historia de la cumbia",
+    "Profesor Gato"
+   ]
+  },
+  {
+   "id": "S5",
+   "archivo": "shorts/short_S5.mp4",
+   "titulo": "Los RÉCORDS de la CUMBIA MEXICANA 📈 #Shorts",
+   "publish_at_utc": "2026-12-14T23:00:00Z",
+   "descripcion": "2.000 millones de vistas y una canción colombiana que México volvió cumbia norteña.\n\n🎬 La carrera COMPLETA de la cumbia (con fuentes): {URL_LARGO}\n\n#Shorts #Cumbia #ProfesorGato",
+   "comentario": "🎬 Video completo aquí 👉 {URL_LARGO}\n¿Cuál es LA cumbia de tu país? 👇",
+   "tags": [
+    "Shorts",
+    "cumbia",
+    "historia de la cumbia",
+    "Profesor Gato"
+   ]
+  }
+ ]
+}
