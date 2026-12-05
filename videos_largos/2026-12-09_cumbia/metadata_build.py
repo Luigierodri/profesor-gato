@@ -75,8 +75,8 @@ SH = [
 meta = {
     "proyecto": "La cumbia: la carrera de relevos", "fecha": "2026-12-09", "titulos_opciones": TITULOS,
     "largo": {
-        "archivo": "render/cumbia_FINAL.mp4", "srt": "render/cumbia.es.srt", "publish_at_utc": "2026-12-10T00:00:00Z", "miniatura": "miniaturas/miniatura_A.jpg",
-        "miniaturas_alternativas": ["miniaturas/miniatura_B.jpg", "miniaturas/miniatura_C.jpg"],
+        "archivo": "render/cumbia_FINAL.mp4", "srt": "render/cumbia.es.srt", "publish_at_utc": "2026-12-10T00:00:00Z", "miniatura": "miniaturas/miniatura_B.jpg",
+        "miniaturas_alternativas": ["miniaturas/miniatura_A.jpg", "miniaturas/miniatura_C.jpg"],
         "titulo": TITULOS[0], "descripcion": DESC, "tags": TAGS, "categoria": "27 (Educación)", "idioma": "es",
         "capitulos": tl["capitulos"], "duracion_seg": round(tl["total"], 1),
         "playlist": "Historias del mundo · Profesor Gato",
